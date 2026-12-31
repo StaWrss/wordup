@@ -1,0 +1,13 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const html=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');
+const match=html.match(/const WORDS\s*=\s*(\[.*?\]);/s);
+assert.ok(match,'WORDS array must exist in index.html');
+const WORDS=JSON.parse(match[1]);
+test('dictionary has 2230 valid records and six CEFR levels',()=>{assert.equal(WORDS.length,2230);assert.deepEqual([...new Set(WORDS.map(w=>w.level))].sort(),['A1','A2','B1','B2','C1','C2'])});
+test('dictionary headwords are unique after case normalization',()=>{const keys=WORDS.map(w=>w.word.trim().toLowerCase());assert.equal(new Set(keys).size,keys.length)});
+test('every dictionary record has required educational fields',()=>{for(const w of WORDS){for(const k of ['word','translation','example','exampleRu','pos'])assert.equal(typeof w[k],'string',w.word+' missing '+k);assert.ok(w.word.trim()&&w.translation.trim()&&w.example.trim()&&w.exampleRu.trim()&&w.pos.trim())}});
+test('dictionary contains no unsupported CEFR labels',()=>assert.ok(WORDS.every(w=>['A1','A2','B1','B2','C1','C2'].includes(w.level))));
+test('placement test has an enabled POS question quota',()=>assert.match(html,/type:'pos',need:Math\.max\(0,3-counts\.pos\),available:posPool\.length>0/));

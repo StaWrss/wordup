@@ -1,5 +1,5 @@
-const CACHE_NAME = 'wordup-pwa-v59';
-const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icons/wordup.svg', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
+const CACHE_NAME = 'wordup-pwa-v65';
+const APP_FILES = ['./', './index.html', './manifest.webmanifest', './wordup.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './maskable-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES.map(url => new Request(url, { cache: 'reload' })))));
 });
