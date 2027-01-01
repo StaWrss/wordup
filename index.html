@@ -277,7 +277,7 @@ body{overflow-x:clip}
 #cardRatings .btn[hidden],#undoRow[hidden],#safetyBar[hidden]{display:none!important}
 #undoRow{display:flex;justify-content:center;margin-top:8px}
 #undoRow .btn{min-height:40px;padding:8px 14px}
-#recallEntry,#wordAudio{display:none!important}
+#wordAudio{display:none!important}
 @media(max-width:600px){
  #cardTools.card-mode{margin-top:8px}
  #cardRatings.actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -301,7 +301,31 @@ body{overflow-x:clip}
 #cardRatings.recall-mode #recallEntry{grid-column:1/-1}
 #cardRatings.recall-mode #again{grid-column:1/-1}
 #cardRatings.recall-mode #know[hidden]{display:none!important}
-#cardRatings:not(.recall-mode) #recallEntry{display:none!important}
+#cardRatings:not(.recall-mode) #recallEntry[hidden]{display:none!important}
+
+
+/* Batch26.31.5 — restore visible Active Recall answer entry on mobile */
+#cardRatings.recall-mode #recallEntry{
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr) 108px;
+ align-items:stretch;
+ gap:8px;
+ width:100%;
+ grid-column:1/-1;
+}
+#cardRatings.recall-mode #recallEntry[hidden]{display:none!important}
+#recallInput{display:block!important;width:100%;min-width:0;min-height:52px;font-size:16px;padding:12px;border-radius:14px}
+#recallSubmit{display:flex;align-items:center;justify-content:center;min-width:0;min-height:52px;padding:10px 8px;white-space:normal}
+#cardRatings.recall-mode #again{grid-column:1/-1;width:100%;min-height:52px}
+@media(max-width:600px){
+ #cardRatings.recall-mode #recallEntry{grid-template-columns:minmax(0,1fr) 104px;gap:8px}
+ #recallInput{font-size:16px;min-height:52px}
+ #recallSubmit{font-size:14px;min-height:52px}
+}
+/* Batch27 */
+#recallFeedback{margin:10px 0;text-align:center;font-weight:700;overflow-wrap:anywhere}#recallFeedback[hidden],#recallSubmit[hidden]{display:none!important}
+#recallFeedback[data-result=correct]{color:#4ade80}#recallFeedback[data-result=partial]{color:#fbbf24}#recallFeedback[data-result=wrong]{color:#f87171}
+#cardRatings.recall-mode #know:not([hidden]){grid-column:1/-1;min-height:52px}
 </style></head>
 <body>
 <div id="onboarding" class="onboarding" hidden role="dialog" aria-modal="true" aria-labelledby="onboardingTitle">
@@ -321,7 +345,7 @@ body{overflow-x:clip}
 <div id="learn-cards" class="subpanel active">
 <div class="duebar"><span id="dueCount">Повторений сегодня: 0</span><button class="btn soft" id="dueToggle">Показать слова к повторению</button></div>
 <div class="card flash" id="flash" role="button" tabindex="0" aria-label="Показать перевод"><div class="word" id="cardWord">hello</div><div class="translation" id="cardTranslation" hidden>привет</div><div class="example" id="cardExample" hidden>Hello, my name is Alex.</div><div class="muted" id="cardUsage" hidden style="max-width:620px;margin-top:10px;font-size:13px"></div><div class="hint" id="cardHint">Нажми на карточку, чтобы увидеть перевод</div></div>
-<div class="card-mode" id="cardTools"><button class="btn soft" id="activeRecallToggle" type="button" aria-pressed="false">Активное вспоминание: выкл.</button></div><div class="actions" id="cardRatings"><div class="recall-entry" id="recallEntry" hidden><input class="answer" id="recallInput" type="text" autocomplete="off" autocapitalize="off" placeholder="Введи перевод" aria-label="Введи перевод"></div><button class="btn bad" id="again" type="button" disabled>Не знаю</button><button class="btn good" id="know" type="button" disabled>Знаю</button></div><div class="actions" id="undoRow" hidden><button class="btn soft" id="undoRate" type="button" hidden>↶ Отменить</button></div><div class="actions" id="safetyBar" role="status" hidden><span class="muted" id="safetyText"></span><button class="btn soft" id="safetyDo" type="button"></button><button class="btn soft" id="safetyLater" type="button">Позже</button></div>
+<div class="card-mode" id="cardTools"><button class="btn soft" id="activeRecallToggle" type="button" aria-pressed="false">Активное вспоминание: выкл.</button></div><div id="recallFeedback" role="status" hidden></div><div class="actions" id="cardRatings"><div class="recall-entry" id="recallEntry" hidden><input class="answer" id="recallInput" type="text" autocomplete="off" autocapitalize="off" enterkeyhint="done" placeholder="Введи перевод" aria-label="Введи перевод"><button class="btn primary" id="recallSubmit" type="button">Проверить</button></div><button class="btn bad" id="again" type="button" disabled>Не знаю</button><button class="btn good" id="know" type="button" disabled>Знаю</button></div><div class="actions" id="undoRow" hidden><button class="btn soft" id="undoRate" type="button" hidden>↶ Отменить</button></div><div class="actions" id="safetyBar" role="status" hidden><span class="muted" id="safetyText"></span><button class="btn soft" id="safetyDo" type="button"></button><button class="btn soft" id="safetyLater" type="button">Позже</button></div>
 <p class="muted" style="text-align:center;font-size:13px" id="learnCount"></p>
 </div>
 <section id="dictionary" class="subpanel">
@@ -456,11 +480,49 @@ function adaptiveLearningLevel(){
 function allDue(){const unique=new Map();for(const w of LEVELS.flatMap(dueWords))if(!unique.has(w.word))unique.set(w.word,w);return [...unique.values()].sort((a,b)=>(schedule[a.word]?.due??probe[a.word]?.due??0)-(schedule[b.word]?.due??probe[b.word]?.due??0))}function newWordsTodayCount(){const today=todayKey();return Object.entries(history).filter(([word,items])=>Array.isArray(items)&&items.some(x=>x.source==="card"&&new Date(x.at).toDateString()===new Date().toDateString())&&(!schedule[word]||!history[word].some(x=>x.source==="card"&&new Date(x.at).toDateString()!==new Date().toDateString()))).length}
 function activePool(){const due=allDue();if(reviewOnly)return due;const studied=new Set(Object.entries(history).filter(([word,items])=>Array.isArray(items)&&items.some(x=>x&&x.source==="card")).map(([word])=>word));const remaining=Math.max(0,newWordsTarget+extraNew-newWordsTodayCount());const fresh=currentWords(adaptiveLearningLevel()).filter(w=>!studied.has(w.word)&&!schedule[w.word]&&!known.includes(w.word)&&!probe[w.word]).slice(0,remaining);const unique=new Map();for(const w of due.concat(fresh))if(!unique.has(w.word))unique.set(w.word,w);return [...unique.values()]}
 function levelButtons(target,selectedLevel,callback){$(target).innerHTML=LEVELS.map(l=>`<button class="level ${l===selectedLevel?"active":""}" data-level="${l}">${l}</button>`).join("");$(target).querySelectorAll("button").forEach(b=>b.onclick=()=>callback(b.dataset.level))}
-let pending=false,lastRate=0,activeRecall=false,recallSubmitted=false;function renderCard(){pending=false;$("dueToggle").hidden=false;let list=activePool();if(!list.length){$("cardWord").textContent="На сегодня всё!";$("cardTranslation").hidden=true;$("cardExample").hidden=true;$("cardHint").textContent="На сегодня новых слов и повторений больше нет. Отличная работа!";$("learnCount").textContent="Повторения сохраняются, а новые слова подбираются по результату входного теста.";$("dueCount").textContent="К повторению сейчас: 0";$("dueToggle").textContent="Показать все слова";["again","know"].forEach(id=>$(id).disabled=true);if(!reviewOnly){const more=currentWords(adaptiveLearningLevel()).some(w=>!schedule[w.word]&&!known.includes(w.word)&&!history[w.word]?.some(x=>x.source==="card"));$("cardHint").textContent=more?"Дневная норма новых слов выполнена, повторений сейчас нет.":"В этой подборке больше нет новых слов. Можно продолжить завтра или повторить изученное.";$("learnCount").textContent="";$("dueToggle").textContent="Учить ещё 5 слов";$("dueToggle").hidden=!more}else $("cardHint").textContent="Сейчас нет слов для повторения.";return} $("cardRatings").classList.toggle("recall-mode",activeRecall);$("know").disabled=true;$("again").disabled=!activeRecall;$("know").hidden=activeRecall;$("again").hidden=false;$("recallEntry").hidden=!activeRecall;$("recallInput").value="";$("recallInput").disabled=false;if(index>=list.length)index=0;let w=list[index];$("cardWord").textContent=w.word;$("cardTranslation").textContent=w.translation;$("cardExample").innerHTML=exampleHTML(w);$("cardUsage").textContent=usageNote(w);$("cardTranslation").hidden=true;$("cardExample").hidden=true;$("cardUsage").hidden=true;$("recallEntry").hidden=!activeRecall;$("recallInput").value="";$("recallInput").disabled=false;recallSubmitted=false;$("cardHint").textContent=activeRecall?"Введи перевод и нажми Enter или коснись карточки, чтобы увидеть ответ":"Нажми на карточку, чтобы перевернуть";shown=false;$("flash").classList.remove("revealed");$("know").disabled=true;$("again").disabled=!activeRecall;$("learnCount").textContent=`Слово ${index+1} из ${list.length} · ${known.length} выучено всего`;$("dueCount").textContent=`К повторению сейчас: ${allDue().length}`;$("dueToggle").textContent=reviewOnly?"Показать все слова":"Показать слова к повторению"}
+let pending=false,lastRate=0,activeRecall=false,recallSubmitted=false;function renderCard(){pending=false;$("recallFeedback").hidden=true;$("recallSubmit").hidden=false;$("know").textContent="Знаю";$("again").textContent="Не знаю";$("dueToggle").hidden=false;let list=activePool();if(!list.length){$("cardWord").textContent="На сегодня всё!";$("cardTranslation").hidden=true;$("cardExample").hidden=true;$("cardHint").textContent="На сегодня новых слов и повторений больше нет. Отличная работа!";$("learnCount").textContent="Повторения сохраняются, а новые слова подбираются по результату входного теста.";$("dueCount").textContent="К повторению сейчас: 0";$("dueToggle").textContent="Показать все слова";["again","know"].forEach(id=>$(id).disabled=true);if(!reviewOnly){const more=currentWords(adaptiveLearningLevel()).some(w=>!schedule[w.word]&&!known.includes(w.word)&&!history[w.word]?.some(x=>x.source==="card"));$("cardHint").textContent=more?"Дневная норма новых слов выполнена, повторений сейчас нет.":"В этой подборке больше нет новых слов. Можно продолжить завтра или повторить изученное.";$("learnCount").textContent="";$("dueToggle").textContent="Учить ещё 5 слов";$("dueToggle").hidden=!more}else $("cardHint").textContent="Сейчас нет слов для повторения.";return} $("cardRatings").classList.toggle("recall-mode",activeRecall);$("know").disabled=true;$("again").disabled=!activeRecall;$("know").hidden=activeRecall;$("again").hidden=false;$("recallEntry").hidden=!activeRecall;$("recallInput").value="";$("recallInput").disabled=false;if(index>=list.length)index=0;let w=list[index];$("cardWord").textContent=w.word;$("cardTranslation").textContent=w.translation;$("cardExample").innerHTML=exampleHTML(w);$("cardUsage").textContent=usageNote(w);$("cardTranslation").hidden=true;$("cardExample").hidden=true;$("cardUsage").hidden=true;$("recallEntry").hidden=!activeRecall;$("recallInput").value="";$("recallInput").disabled=false;recallSubmitted=false;$("cardHint").textContent=activeRecall?"Введи перевод и нажми Enter или коснись карточки, чтобы увидеть ответ":"Нажми на карточку, чтобы перевернуть";shown=false;$("flash").classList.remove("revealed");$("know").disabled=true;$("again").disabled=!activeRecall;$("learnCount").textContent=`Слово ${index+1} из ${list.length} · ${known.length} выучено всего`;$("dueCount").textContent=`К повторению сейчас: ${allDue().length}`;$("dueToggle").textContent=reviewOnly?"Показать все слова":"Показать слова к повторению"}
+function gradeAnswer(value,translation){
+ const ok=variants(translation),answer=norm(value),parts=String(value??"").split(/[,;\/]/).map(norm).filter(Boolean);
+ if(!answer||!parts.length)return "wrong";
+ if(ok.includes(answer)||parts.every(part=>ok.includes(part)))return "correct";
+ const distanceOne=(a,b)=>{
+  if(a.length<6||b.length<6||Math.abs(a.length-b.length)>1)return false;
+  let i=0,j=0,edits=0;
+  while(i<a.length&&j<b.length){
+   if(a[i]===b[j]){i++;j++;continue;}
+   if(++edits>1)return false;
+   if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++;}
+  }
+  if(i<a.length||j<b.length)edits++;
+  return edits===1;
+ };
+ // «Почти» допускает ровно одну опечатку в длинном слове; пропуск целого слова
+ // или ответ только частью многословного перевода не считается близким ответом.
+ const typoMatch=ok.some(candidate=>{
+  const expected=candidate.split(" "),given=answer.split(" ");
+  if(expected.length!==given.length)return false;
+  let typoCount=0;
+  for(let i=0;i<expected.length;i++){
+   if(expected[i]===given[i])continue;
+   if(!distanceOne(expected[i],given[i]))return false;
+   typoCount++;
+  }
+  return typoCount===1;
+ });
+ return typoMatch?"partial":"wrong";
+}
+function showResult(r){
+ const k=$("know"),a=$("again"),f=$("recallFeedback");
+ f.textContent={correct:"✓ Правильно",partial:"≈ Почти: сравни свой ответ с переводом",wrong:"✗ Не совпало с переводом",dontknow:"Запомни перевод — слово вернётся на повторение"}[r];
+ f.dataset.result=r;f.hidden=false;$("recallSubmit").hidden=true;$("recallInput").disabled=true;$("cardHint").textContent="";
+ k.hidden=r==="dontknow";k.disabled=k.hidden;a.hidden=r==="correct";a.disabled=a.hidden;
+ k.textContent=r==="correct"?"Дальше":r==="partial"?"Засчитать":"Мой ответ тоже верный";
+ a.textContent=r==="partial"?"Не засчитывать":"Дальше";
+}
 function reveal(){if(!shown&&!pending){shown=true;$("flash").classList.add("revealed");$("cardTranslation").hidden=false;$("cardExample").hidden=false;$("cardUsage").hidden=false;$("cardHint").textContent="Оцени, насколько легко вспомнил";if(activeRecall){recallSubmitted=true;$("recallEntry").hidden=false;$("know").hidden=true;$("know").disabled=true;$("again").hidden=false;$("again").disabled=false;$("recallInput").disabled=true;}else{$("recallEntry").hidden=true;$("know").hidden=false;$("again").hidden=false;$("know").disabled=false;$("again").disabled=false;}seen++;persist()}}
-function submitRecall(){if(!activeRecall||shown)return;const value=$("recallInput").value.trim();if(!value){$("recallInput").focus();$("recallInput").setAttribute("aria-invalid","true");return}$("recallInput").removeAttribute("aria-invalid");reveal()}
+function submitRecall(){if(!activeRecall||shown||pending)return;const input=$("recallInput"),value=input.value.trim(),w=activePool()[index];if(!value||!w){input.focus();input.setAttribute("aria-invalid","true");return}input.removeAttribute("aria-invalid");const r=gradeAnswer(value,w.translation);input.blur();reveal();showResult(r)}
 $("activeRecallToggle").onclick=()=>{activeRecall=!activeRecall;$("activeRecallToggle").textContent=activeRecall?"Активное вспоминание: вкл.":"Активное вспоминание: выкл.";$("activeRecallToggle").setAttribute("aria-pressed",String(activeRecall));renderCard()};
-$("recallInput").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();submitRecall()}});
+$("recallSubmit").onclick=submitRecall;$("recallInput").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();submitRecall()}});
 $("flash").onclick=reveal;$("flash").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();reveal()}}
 const againLabel=$("again").textContent;function nextCard(){const c=activePool()[index];if(c&&c.word===lastRated)index++;renderCard()}let lastRated="";function addWordHistory(word,kind,source="card"){
  let key=word.word,arr=Array.isArray(history[key])?history[key]:[];
@@ -506,10 +568,10 @@ function rateCard(kind){
  if(kind==="again"){hard[w.word]=1;known=known.filter(x=>x!==w.word);note(w.word,false)}else if(kind==="hard"){hard[w.word]=1;note(w.word,true);if(!known.includes(w.word))known.push(w.word)}else{delete hard[w.word];note(w.word,true);if(!known.includes(w.word))known.push(w.word)}
  lastRated=w.word;addWordHistory(w,kind);addDailyActivity("card",wasNew);if(!persist()){applyRating(before);updateStats();showSafety("Оценка не сохранена.","Скачать копию",exportProgress);return}undoState={before,after:captureRating(w.word)};$("undoRate").hidden=false;$("undoRow").hidden=false;nextCard()
 }
-$("know").onclick=()=>rateCard("know");$("again").onclick=()=>rateCard("again");
+$("know").onclick=()=>rateCard("know");$("again").onclick=()=>{if(activeRecall&&!shown){reveal();showResult("dontknow")}else rateCard("again")};
 $("dueToggle").onclick=()=>{if(!reviewOnly&&!activePool().length)extraNew+=5;else reviewOnly=!reviewOnly;index=0;renderCard()};
 function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function norm(t){return t.toLowerCase().replace(/ё/g,"е").replace(/[.!?«»"]/g,"").replace(/\s+/g," ").trim()}
+function norm(t){return String(t??"").normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/[^\p{L}\p{N}]+/gu," ").replace(/\s+/g," ").trim()}
 function variants(t){return [t.replace(/\(.*?\)/g,""),t.replace(/[()]/g,"")].flatMap(x=>x.split(/[,;\/]/)).concat(t).map(norm).filter(Boolean)}function englishVariants(t){const n=norm(t);return [n,...Object.entries(MERGED).filter(([from,to])=>norm(to)===n).map(([from])=>norm(from))]}
 function dueProbes(){return shuffle(WORDS.filter(w=>probe[w.word]&&probe[w.word].due<=Date.now()&&!schedule[w.word]))}function startQuiz(){$("quizNext").onclick=advanceQuiz;let pool=currentWords(testLevel).filter(w=>quizSource==="all"||(quizSource==="saved"?saved.includes(w.word):(quizSource==="hard"?hard:errors)[w.word]));let fresh=shuffle(pool.filter(w=>!recent.includes(w.word)));let seen=shuffle(pool.filter(w=>recent.includes(w.word)));quiz=fresh.concat(seen).slice(0,10);if(quizSource==="all"){const p=dueProbes().slice(0,2);if(p.length)quiz=shuffle(p.concat(quiz.filter(w=>!p.includes(w))).slice(0,10))}recent=recent.concat(quiz.map(w=>w.word)).slice(-100);qIndex=0;score=0;quizMistakes=[];$("quizNext").textContent="Дальше →";$("quizNext").disabled=quiz.length===0;renderQuestion()}
 function renderQuestion(){selected=false;actualQuizMode=quizMode==="mixed"?["en-ru","ru-en","type","type-en","context"][Math.floor(Math.random()*5)]:quizMode;$("quizNext").textContent="Дальше →";$("quizNext").disabled=true;$("quizFeedback").textContent="";let w=quiz[qIndex];if(w&&actualQuizMode==="context"&&!hasExactHeadword(w.example,w.word))actualQuizMode="en-ru";if(!w){$("quizQuestion").textContent=quizSource==="all"?"В этом уровне пока нет слов":"Здесь пока пусто: таких слов на этом уровне нет";$("quizProgress").textContent="";$("quizBar").style.width="0";$("answers").innerHTML="";return}$("quizProgress").textContent=`Вопрос ${qIndex+1} из ${quiz.length} · Очки: ${score}`;$("quizBar").style.width=(qIndex/quiz.length*100)+"%";if(actualQuizMode==="type-en"){$("quizQuestion").textContent=`Напиши английское слово для значения: “${w.translation}”`;$("answers").innerHTML=`<input class="answer" id="typed" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="English word" aria-label="Английское слово"><button class="btn primary" id="typedCheck">Проверить</button>`;const check=()=>{const v=norm($("typed").value);if(selected||!v)return;selected=true;$("typed").disabled=$("typedCheck").disabled=true;finish(englishVariants(w.word).includes(v),w,w.word)};$("typedCheck").onclick=check;$("typed").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();check()}};return}if(actualQuizMode==="context"){$("quizQuestion").textContent=`Какое слово подходит по смыслу?\n${maskHeadword(w.example,w.word)}`;let distractors=shuffle(currentWords(testLevel).filter(x=>x.word!==w.word&&!sameMeaning(x,w)&&x.pos===w.pos));if(distractors.length<3){const used=new Set([w.word,...distractors.map(x=>x.word)]);distractors=distractors.concat(shuffle(currentWords(testLevel).filter(x=>!used.has(x.word)&&!sameMeaning(x,w))))}let opts=shuffle([w.word,...distractors.slice(0,3).map(x=>x.word)]);$("answers").innerHTML=opts.map(a=>`<button class="answer">${a}</button>`).join("");$("answers").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(selected)return;selected=true;const right=b.textContent===w.word;$("answers").querySelectorAll("button").forEach(x=>{if(x.textContent===w.word)x.classList.add("correct");else if(x===b)x.classList.add("wrong")});finish(right,w,w.word)});return}if(actualQuizMode==="sentence"){$("quizQuestion").textContent=`Собери английское предложение по переводу: “${w.exampleRu}”`;$("answers").innerHTML="";const bank=document.createElement("div");bank.className="actions";bank.id="sentenceBank";const chosen=document.createElement("div");chosen.className="wordrow";chosen.id="sentenceChosen";chosen.style.minHeight="54px";chosen.textContent="Нажимай на слова в правильном порядке";const check=document.createElement("button");check.className="btn primary";check.textContent="Проверить предложение";check.disabled=true;const tokens=(w.example.match(/[\p{L}\p{N}’'-]+|[^\s\p{L}\p{N}’'-]+/gu)||[]).filter(Boolean);let picked=[];const renderSentence=()=>{chosen.textContent=picked.length?picked.map(x=>x.text).join(" "):"Нажимай на слова в правильном порядке";check.disabled=picked.length!==tokens.length;bank.querySelectorAll("button").forEach((b,i)=>b.disabled=picked.some(x=>String(x.index)===b.dataset.index))};shuffle(tokens.map((text,index)=>({text,index}))).forEach(item=>{const b=document.createElement("button");b.className="answer";b.type="button";b.dataset.index=String(item.index);b.textContent=item.text;b.onclick=()=>{if(picked.some(x=>x.index===item.index))return;picked.push(item);renderSentence()};bank.append(b)});const undo=document.createElement("button");undo.className="btn soft";undo.textContent="Убрать последнее";undo.onclick=()=>{picked.pop();renderSentence()};const controls=document.createElement("div");controls.className="actions";controls.append(undo,check);$("answers").append(chosen,bank,controls);check.onclick=()=>{if(selected||picked.length!==tokens.length)return;selected=true;const built=picked.map(x=>x.text).join(" ").replace(/\s+([,.!?;:])/g,"$1").trim();const target=w.example.trim();const right=norm(built)===norm(target);check.disabled=true;bank.querySelectorAll("button").forEach(b=>b.disabled=true);finish(right,w,target)};return}if(actualQuizMode==="type"){$("quizQuestion").textContent=`Напиши перевод слова “${w.word}”`;$("answers").innerHTML=`<input class="answer" id="typed" autocomplete="off" placeholder="Перевод на русском" aria-label="Перевод"><button class="btn primary" id="typedCheck">Проверить</button>`;let check=()=>{let v=norm($("typed").value);if(selected||!v)return;selected=true;$("typed").disabled=$("typedCheck").disabled=true;finish(variants(w.translation).includes(v),w,w.translation);$("quizNext").focus()};$("typedCheck").onclick=check;$("typed").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();check()}};return}let prompt=actualQuizMode!=="ru-en"?w.word:w.translation;let correctAnswer=actualQuizMode!=="ru-en"?w.translation:w.word;$("quizQuestion").textContent=`Как ${actualQuizMode!=="ru-en"?"переводится":"будет по-английски"} “${prompt}”?`;let wrong=[...new Set(currentWords(testLevel).filter(x=>x.word!==w.word&&!sameMeaning(x,w)).map(x=>actualQuizMode!=="ru-en"?x.translation:x.word).filter(a=>a!==correctAnswer))];shuffle(wrong);let opts=[correctAnswer,...wrong.slice(0,3)];shuffle(opts);$("answers").innerHTML=opts.map((a,i)=>`<button class="answer" data-answer="${i}">${a}</button>`).join("");$("answers").querySelectorAll("button").forEach(b=>b.onclick=()=>chooseAnswer(b,w))}

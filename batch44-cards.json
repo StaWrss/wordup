@@ -1,0 +1,434 @@
+[
+  {
+    "level": "A2",
+    "word": "basin",
+    "translation": "раковина; таз",
+    "example": "Wash the vegetables in the basin.",
+    "exampleRu": "Помой овощи в тазу.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "billboard",
+    "translation": "рекламный щит",
+    "example": "A large billboard stood beside the road.",
+    "exampleRu": "Большой рекламный щит стоял у дороги.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "blister",
+    "translation": "волдырь; мозоль",
+    "example": "These new shoes gave me a blister.",
+    "exampleRu": "Из-за новой обуви у меня появилась мозоль.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "chores",
+    "translation": "домашние дела",
+    "example": "I do my chores before playing games.",
+    "exampleRu": "Я делаю домашние дела перед играми.",
+    "pos": "сущ. мн.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "courtyard",
+    "translation": "внутренний двор",
+    "example": "The children were playing in the courtyard.",
+    "exampleRu": "Дети играли во внутреннем дворе.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "craft",
+    "translation": "ремесло; поделка",
+    "example": "Making models is a popular craft.",
+    "exampleRu": "Изготовление моделей — популярное ремесло.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "dairy",
+    "translation": "молочные продукты; молочный отдел",
+    "example": "Keep dairy products in the fridge.",
+    "exampleRu": "Храни молочные продукты в холодильнике.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "detergent",
+    "translation": "моющее средство",
+    "example": "Use a little detergent to wash the dishes.",
+    "exampleRu": "Используй немного моющего средства для мытья посуды.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "faucet",
+    "translation": "кран (водопроводный)",
+    "example": "The faucet is leaking.",
+    "exampleRu": "Кран протекает.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "footpath",
+    "translation": "пешеходная дорожка",
+    "example": "Follow the footpath through the park.",
+    "exampleRu": "Иди по пешеходной дорожке через парк.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "handful",
+    "translation": "горсть",
+    "example": "Add a handful of nuts.",
+    "exampleRu": "Добавь горсть орехов.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "hillside",
+    "translation": "склон холма",
+    "example": "A small house stood on the hillside.",
+    "exampleRu": "На склоне холма стоял маленький дом.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "intersection",
+    "translation": "перекрёсток",
+    "example": "Turn left at the next intersection.",
+    "exampleRu": "На следующем перекрёстке поверни налево.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "leftovers",
+    "translation": "остатки еды",
+    "example": "We ate the leftovers for lunch.",
+    "exampleRu": "Мы съели оставшуюся еду на обед.",
+    "pos": "сущ. мн.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "outlet",
+    "translation": "розетка; торговая точка",
+    "example": "The lamp is plugged into the outlet.",
+    "exampleRu": "Лампа подключена к розетке.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "pantry",
+    "translation": "кладовая",
+    "example": "There is some rice in the pantry.",
+    "exampleRu": "В кладовой есть немного риса.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "roadside",
+    "translation": "обочина; придорожный",
+    "example": "We stopped at a roadside cafe.",
+    "exampleRu": "Мы остановились в придорожном кафе.",
+    "pos": "сущ./прил.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "stain",
+    "translation": "пятно",
+    "example": "There is a coffee stain on my shirt.",
+    "exampleRu": "На моей рубашке пятно от кофе.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "sunrise",
+    "translation": "восход солнца",
+    "example": "We watched the sunrise from the beach.",
+    "exampleRu": "Мы смотрели на восход солнца с пляжа.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "sunset",
+    "translation": "закат",
+    "example": "The sky turned orange at sunset.",
+    "exampleRu": "На закате небо стало оранжевым.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "windshield",
+    "translation": "лобовое стекло",
+    "example": "A stone hit the windshield.",
+    "exampleRu": "Камень попал в лобовое стекло.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "acknowledgement",
+    "translation": "подтверждение; признание",
+    "example": "I received an acknowledgement of my application.",
+    "exampleRu": "Я получил подтверждение о принятии моей заявки.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "afterthought",
+    "translation": "запоздалая мысль; мысль вдогонку",
+    "example": "The apology sounded like an afterthought.",
+    "exampleRu": "Извинение прозвучало как мысль, добавленная задним числом.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "backlog",
+    "translation": "накопившийся объём работы",
+    "example": "The team is trying to clear its backlog.",
+    "exampleRu": "Команда пытается разобрать накопившуюся работу.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "bystander",
+    "translation": "свидетель; случайный прохожий",
+    "example": "A bystander called for help.",
+    "exampleRu": "Очевидец позвал на помощь.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "caretaker",
+    "translation": "смотритель; человек, ухаживающий за кем-либо",
+    "example": "The caretaker opens the building every morning.",
+    "exampleRu": "Смотритель открывает здание каждое утро.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "courtesy",
+    "translation": "вежливость; любезность",
+    "example": "He treated the guests with courtesy.",
+    "exampleRu": "Он вежливо обращался с гостями.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "exhaustion",
+    "translation": "истощение; сильная усталость",
+    "example": "She fell asleep from exhaustion.",
+    "exampleRu": "Она уснула от сильной усталости.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "expectancy",
+    "translation": "ожидаемая продолжительность; ожидание",
+    "example": "Life expectancy has increased.",
+    "exampleRu": "Ожидаемая продолжительность жизни увеличилась.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "friction",
+    "translation": "трение; разногласия",
+    "example": "There is some friction between the teams.",
+    "exampleRu": "Между командами есть некоторые разногласия.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "hardship",
+    "translation": "трудность; лишения",
+    "example": "The family faced financial hardship.",
+    "exampleRu": "Семья столкнулась с финансовыми трудностями.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "landmark",
+    "translation": "достопримечательность; важное событие",
+    "example": "The tower is a famous city landmark.",
+    "exampleRu": "Башня — известная городская достопримечательность.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "misunderstanding",
+    "translation": "недоразумение",
+    "example": "The problem was caused by a misunderstanding.",
+    "exampleRu": "Проблема возникла из-за недоразумения.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "outlook",
+    "translation": "перспектива; взгляд на вещи",
+    "example": "The economic outlook has improved.",
+    "exampleRu": "Экономические перспективы улучшились.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "ownership",
+    "translation": "право собственности; владение",
+    "example": "The document proves ownership of the car.",
+    "exampleRu": "Документ подтверждает право собственности на автомобиль.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "receptionist",
+    "translation": "администратор на ресепшене",
+    "example": "Ask the receptionist for your room key.",
+    "exampleRu": "Попроси ключ от номера у администратора.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "sibling",
+    "translation": "брат или сестра",
+    "example": "She has two siblings.",
+    "exampleRu": "У неё есть брат и сестра.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "workload",
+    "translation": "рабочая нагрузка",
+    "example": "My workload is heavier this month.",
+    "exampleRu": "В этом месяце моя рабочая нагрузка выше.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "benchmark",
+    "translation": "ориентир; эталонный показатель",
+    "example": "The report sets a new benchmark.",
+    "exampleRu": "Отчёт устанавливает новый ориентир.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "incentivise",
+    "translation": "стимулировать; создавать стимулы",
+    "example": "The policy incentivises companies to innovate.",
+    "exampleRu": "Эта политика стимулирует компании внедрять инновации.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "interim",
+    "translation": "временный; промежуточный",
+    "example": "An interim report will be published next week.",
+    "exampleRu": "Промежуточный отчёт опубликуют на следующей неделе.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "prolong",
+    "translation": "продлевать",
+    "example": "The repairs may prolong the closure.",
+    "exampleRu": "Ремонт может продлить закрытие.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "reassure",
+    "translation": "успокаивать; заверять",
+    "example": "The teacher reassured the worried students.",
+    "exampleRu": "Учитель успокоил встревоженных учеников.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "shortcoming",
+    "translation": "недостаток; слабое место",
+    "example": "The report identifies several shortcomings.",
+    "exampleRu": "В отчёте указано несколько недостатков.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "thereafter",
+    "translation": "после этого; впоследствии",
+    "example": "He moved abroad and thereafter rarely visited.",
+    "exampleRu": "Он переехал за границу и после этого редко приезжал.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "C1",
+    "word": "foreseeable",
+    "translation": "предсказуемый; обозримый",
+    "example": "No major changes are foreseeable.",
+    "exampleRu": "В обозримом будущем серьёзных изменений не ожидается.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "C1",
+    "word": "indictment",
+    "translation": "обвинительный акт; обвинение",
+    "example": "The report was an indictment of poor management.",
+    "exampleRu": "Отчёт стал обвинением в плохом управлении.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  },
+  {
+    "level": "C2",
+    "word": "cogency",
+    "translation": "убедительность; логическая сила",
+    "example": "The cogency of the argument was widely recognised.",
+    "exampleRu": "Убедительность аргумента получила широкое признание.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch44 curated expansion"
+  }
+]

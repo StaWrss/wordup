@@ -1,0 +1,1208 @@
+[
+ {
+  "level": "A1",
+  "word": "best",
+  "translation": "лучший",
+  "example": "She is my best friend.",
+  "exampleRu": "Она моя лучшая подруга.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "better",
+  "translation": "лучше",
+  "example": "This idea is better.",
+  "exampleRu": "Эта идея лучше.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "bike",
+  "translation": "велосипед",
+  "example": "I ride my bike.",
+  "exampleRu": "Я катаюсь на велосипеде.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "born",
+  "translation": "родиться (be born)",
+  "example": "I was born in May.",
+  "exampleRu": "Я родился в мае.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "card",
+  "translation": "карта, открытка",
+  "example": "I sent her a card.",
+  "exampleRu": "Я послал ей открытку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "check",
+  "translation": "проверять",
+  "example": "Check your answers.",
+  "exampleRu": "Проверь свои ответы.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "children",
+  "translation": "дети",
+  "example": "The children are playing.",
+  "exampleRu": "Дети играют.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "clear",
+  "translation": "ясный, понятный",
+  "example": "Is the task clear?",
+  "exampleRu": "Задание понятно?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "club",
+  "translation": "клуб",
+  "example": "He joined a chess club.",
+  "exampleRu": "Он вступил в шахматный клуб.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "college",
+  "translation": "колледж",
+  "example": "She goes to college.",
+  "exampleRu": "Она учится в колледже.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "cooking",
+  "translation": "приготовление еды",
+  "example": "I enjoy cooking.",
+  "exampleRu": "Я люблю готовить.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "cut",
+  "translation": "резать",
+  "example": "Cut the bread, please.",
+  "exampleRu": "Порежь хлеб, пожалуйста.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "dark",
+  "translation": "тёмный",
+  "example": "The room is dark.",
+  "exampleRu": "В комнате темно.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "dead",
+  "translation": "мёртвый",
+  "example": "The phone is dead.",
+  "exampleRu": "Телефон разрядился.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "deep",
+  "translation": "глубокий",
+  "example": "The river is deep.",
+  "exampleRu": "Река глубокая.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "dollar",
+  "translation": "доллар",
+  "example": "It costs one dollar.",
+  "exampleRu": "Это стоит один доллар.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "end",
+  "translation": "конец",
+  "example": "I liked the end.",
+  "exampleRu": "Мне понравился конец.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "everything",
+  "translation": "всё",
+  "example": "Everything is fine.",
+  "exampleRu": "Всё в порядке.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fact",
+  "translation": "факт",
+  "example": "That is a fact.",
+  "exampleRu": "Это факт.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "few",
+  "translation": "несколько, мало",
+  "example": "I have a few books.",
+  "exampleRu": "У меня есть несколько книг.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fill",
+  "translation": "наполнять",
+  "example": "Fill the glass.",
+  "exampleRu": "Наполни стакан.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fine",
+  "translation": "хороший; в порядке",
+  "example": "I am fine, thanks.",
+  "exampleRu": "У меня всё хорошо, спасибо.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fire",
+  "translation": "огонь, пожар",
+  "example": "The fire is warm.",
+  "exampleRu": "Огонь тёплый.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fourteen",
+  "translation": "четырнадцать",
+  "example": "He is fourteen.",
+  "exampleRu": "Ему четырнадцать.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "free",
+  "translation": "свободный; бесплатный",
+  "example": "Are you free today?",
+  "exampleRu": "Ты свободен сегодня?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "full",
+  "translation": "полный",
+  "example": "The bus is full.",
+  "exampleRu": "Автобус полон.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fun",
+  "translation": "веселье",
+  "example": "We had great fun.",
+  "exampleRu": "Мы отлично повеселились.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "great",
+  "translation": "отличный; великий",
+  "example": "That is great news.",
+  "exampleRu": "Это отличная новость.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "grey",
+  "translation": "серый",
+  "example": "The sky is grey.",
+  "exampleRu": "Небо серое.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "group",
+  "translation": "группа",
+  "example": "Work in a group.",
+  "exampleRu": "Работайте в группе.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "grow",
+  "translation": "расти; выращивать",
+  "example": "Plants grow fast.",
+  "exampleRu": "Растения растут быстро.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "half",
+  "translation": "половина",
+  "example": "Half of the cake is gone.",
+  "exampleRu": "Половины торта уже нет.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "hard",
+  "translation": "трудный; твёрдый",
+  "example": "The test was hard.",
+  "exampleRu": "Тест был трудным.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "hate",
+  "translation": "ненавидеть",
+  "example": "I hate getting up early.",
+  "exampleRu": "Ненавижу рано вставать.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "here",
+  "translation": "здесь, сюда",
+  "example": "Come here, please.",
+  "exampleRu": "Подойди сюда, пожалуйста.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "hit",
+  "translation": "ударять",
+  "example": "Don't hit the ball hard.",
+  "exampleRu": "Не бей по мячу сильно.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "hope",
+  "translation": "надеяться; надежда",
+  "example": "I hope you are well.",
+  "exampleRu": "Надеюсь, у вас всё хорошо.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ice",
+  "translation": "лёд",
+  "example": "Add some ice.",
+  "exampleRu": "Добавь немного льда.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "is",
+  "translation": "есть (форма be)",
+  "example": "She is a nurse.",
+  "exampleRu": "Она медсестра.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "kind",
+  "translation": "добрый; вид",
+  "example": "He is very kind.",
+  "exampleRu": "Он очень добрый.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "let",
+  "translation": "позволять",
+  "example": "Let me help you.",
+  "exampleRu": "Позволь мне помочь.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "line",
+  "translation": "линия; очередь",
+  "example": "Draw a straight line.",
+  "exampleRu": "Проведи прямую линию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "lion",
+  "translation": "лев",
+  "example": "The lion is sleeping.",
+  "exampleRu": "Лев спит.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "list",
+  "translation": "список",
+  "example": "Make a shopping list.",
+  "exampleRu": "Составь список покупок.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "little",
+  "translation": "маленький; немного",
+  "example": "We have a little dog.",
+  "exampleRu": "У нас маленькая собака.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "lot",
+  "translation": "много (a lot of)",
+  "example": "I have a lot of work.",
+  "exampleRu": "У меня много работы.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "main",
+  "translation": "главный",
+  "example": "This is the main street.",
+  "exampleRu": "Это главная улица.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "married",
+  "translation": "женатый, замужем",
+  "example": "They are married.",
+  "exampleRu": "Они женаты.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "match",
+  "translation": "матч; спичка",
+  "example": "We won the match.",
+  "exampleRu": "Мы выиграли матч.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "mean",
+  "translation": "означать",
+  "example": "What does it mean?",
+  "exampleRu": "Что это значит?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "meet",
+  "translation": "встречать",
+  "example": "Nice to meet you.",
+  "exampleRu": "Приятно познакомиться.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "member",
+  "translation": "член, участник",
+  "example": "He is a team member.",
+  "exampleRu": "Он член команды.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "menu",
+  "translation": "меню",
+  "example": "Can I see the menu?",
+  "exampleRu": "Можно посмотреть меню?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "middle",
+  "translation": "середина",
+  "example": "Stand in the middle.",
+  "exampleRu": "Встань в середину.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "move",
+  "translation": "двигать; переезжать",
+  "example": "We will move soon.",
+  "exampleRu": "Мы скоро переедем.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "mum",
+  "translation": "мама",
+  "example": "My mum is a doctor.",
+  "exampleRu": "Моя мама врач.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "neck",
+  "translation": "шея",
+  "example": "My neck hurts.",
+  "exampleRu": "У меня болит шея.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "nice",
+  "translation": "приятный, милый",
+  "example": "Have a nice day.",
+  "exampleRu": "Хорошего дня.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "nobody",
+  "translation": "никто",
+  "example": "Nobody is at home.",
+  "exampleRu": "Дома никого нет.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "none",
+  "translation": "ни один, нисколько",
+  "example": "None of us knew.",
+  "exampleRu": "Никто из нас не знал.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "noon",
+  "translation": "полдень",
+  "example": "We eat at noon.",
+  "exampleRu": "Мы едим в полдень.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "north",
+  "translation": "север",
+  "example": "The wind is from the north.",
+  "exampleRu": "Ветер с севера.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "now",
+  "translation": "сейчас",
+  "example": "I am busy now.",
+  "exampleRu": "Я сейчас занят.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "order",
+  "translation": "заказ; заказывать",
+  "example": "Can I take your order?",
+  "exampleRu": "Можно принять ваш заказ?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "other",
+  "translation": "другой",
+  "example": "Use the other door.",
+  "exampleRu": "Используйте другую дверь.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "paint",
+  "translation": "краска; красить",
+  "example": "We paint the wall.",
+  "exampleRu": "Мы красим стену.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pair",
+  "translation": "пара",
+  "example": "I need a pair of socks.",
+  "exampleRu": "Мне нужна пара носков.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "paper",
+  "translation": "бумага",
+  "example": "Give me some paper.",
+  "exampleRu": "Дай мне бумаги.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "part",
+  "translation": "часть",
+  "example": "This is the best part.",
+  "exampleRu": "Это лучшая часть.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "party",
+  "translation": "вечеринка",
+  "example": "Come to my party.",
+  "exampleRu": "Приходи на мою вечеринку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pass",
+  "translation": "проходить; передавать",
+  "example": "Pass me the salt.",
+  "exampleRu": "Передай мне соль.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "past",
+  "translation": "прошлое; мимо",
+  "example": "Forget the past.",
+  "exampleRu": "Забудь прошлое.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pen",
+  "translation": "ручка",
+  "example": "I need a blue pen.",
+  "exampleRu": "Мне нужна синяя ручка.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "piece",
+  "translation": "кусок",
+  "example": "Have a piece of cake.",
+  "exampleRu": "Возьми кусок торта.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pig",
+  "translation": "свинья",
+  "example": "The pig is very big.",
+  "exampleRu": "Свинья очень большая.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pink",
+  "translation": "розовый",
+  "example": "She has a pink hat.",
+  "exampleRu": "У неё розовая шапка.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "plane",
+  "translation": "самолёт",
+  "example": "The plane is late.",
+  "exampleRu": "Самолёт задерживается.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "plant",
+  "translation": "растение; сажать",
+  "example": "Water the plant.",
+  "exampleRu": "Полей растение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "player",
+  "translation": "игрок",
+  "example": "He is a good player.",
+  "exampleRu": "Он хороший игрок.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "policewoman",
+  "translation": "женщина-полицейский",
+  "example": "The policewoman helped us.",
+  "exampleRu": "Женщина-полицейский помогла нам.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pool",
+  "translation": "бассейн",
+  "example": "Swim in the pool.",
+  "exampleRu": "Поплавай в бассейне.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "post",
+  "translation": "почта; публиковать",
+  "example": "I sent it by post.",
+  "exampleRu": "Я отправил это почтой.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pound",
+  "translation": "фунт",
+  "example": "It costs one pound.",
+  "exampleRu": "Это стоит один фунт.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "pretty",
+  "translation": "симпатичный; довольно",
+  "example": "What a pretty dress!",
+  "exampleRu": "Какое красивое платье!",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "problem",
+  "translation": "проблема",
+  "example": "No problem at all.",
+  "exampleRu": "Совсем не проблема.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "programme",
+  "translation": "программа, передача",
+  "example": "I like this programme.",
+  "exampleRu": "Мне нравится эта передача.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "purple",
+  "translation": "фиолетовый",
+  "example": "Her bag is purple.",
+  "exampleRu": "Её сумка фиолетовая.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "quick",
+  "translation": "быстрый",
+  "example": "Take a quick look.",
+  "exampleRu": "Взгляни быстренько.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "radio",
+  "translation": "радио",
+  "example": "Turn on the radio.",
+  "exampleRu": "Включи радио.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "real",
+  "translation": "настоящий",
+  "example": "Is this gold real?",
+  "exampleRu": "Это золото настоящее?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "really",
+  "translation": "действительно",
+  "example": "I really like it.",
+  "exampleRu": "Мне это очень нравится.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "rich",
+  "translation": "богатый",
+  "example": "His uncle is rich.",
+  "exampleRu": "Его дядя богат.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ride",
+  "translation": "ездить верхом, кататься",
+  "example": "Can you ride a horse?",
+  "exampleRu": "Ты умеешь ездить на лошади?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "round",
+  "translation": "круглый",
+  "example": "The table is round.",
+  "exampleRu": "Стол круглый.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sad",
+  "translation": "грустный",
+  "example": "Why are you so sad?",
+  "exampleRu": "Почему ты такой грустный?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "safe",
+  "translation": "безопасный",
+  "example": "This city is safe.",
+  "exampleRu": "Этот город безопасный.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "salad",
+  "translation": "салат",
+  "example": "I made a fruit salad.",
+  "exampleRu": "Я сделал фруктовый салат.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "seat",
+  "translation": "место, сиденье",
+  "example": "Please take a seat.",
+  "exampleRu": "Пожалуйста, присаживайтесь.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sell",
+  "translation": "продавать",
+  "example": "They sell fresh fish.",
+  "exampleRu": "Они продают свежую рыбу.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sheep",
+  "translation": "овца",
+  "example": "The sheep eats grass.",
+  "exampleRu": "Овца ест траву.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "shopping",
+  "translation": "покупки",
+  "example": "I go shopping on Sunday.",
+  "exampleRu": "Я хожу за покупками в воскресенье.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "show",
+  "translation": "показывать",
+  "example": "Show me the photo.",
+  "exampleRu": "Покажи мне фото.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sick",
+  "translation": "больной",
+  "example": "I feel sick today.",
+  "exampleRu": "Мне сегодня нехорошо.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sign",
+  "translation": "знак; подписывать",
+  "example": "Look at that sign.",
+  "exampleRu": "Посмотри на тот знак.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "singer",
+  "translation": "певец",
+  "example": "She is a famous singer.",
+  "exampleRu": "Она известная певица.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "somebody",
+  "translation": "кто-то",
+  "example": "Somebody is at the door.",
+  "exampleRu": "Кто-то за дверью.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sorry",
+  "translation": "извините; сожалеющий",
+  "example": "Sorry, I am late.",
+  "exampleRu": "Извините, я опоздал.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sound",
+  "translation": "звук; звучать",
+  "example": "I heard a strange sound.",
+  "exampleRu": "Я услышал странный звук.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "south",
+  "translation": "юг",
+  "example": "Birds fly south.",
+  "exampleRu": "Птицы летят на юг.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "space",
+  "translation": "космос; место",
+  "example": "There is no space here.",
+  "exampleRu": "Здесь нет места.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "spell",
+  "translation": "произносить по буквам",
+  "example": "How do you spell it?",
+  "exampleRu": "Как это пишется?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sport",
+  "translation": "спорт",
+  "example": "What sport do you like?",
+  "exampleRu": "Какой спорт ты любишь?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "stand",
+  "translation": "стоять",
+  "example": "Don't stand in the rain.",
+  "exampleRu": "Не стой под дождём.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "star",
+  "translation": "звезда",
+  "example": "I can see a bright star.",
+  "exampleRu": "Я вижу яркую звезду.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "student",
+  "translation": "студент, ученик",
+  "example": "He is a good student.",
+  "exampleRu": "Он хороший студент.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "such",
+  "translation": "такой",
+  "example": "It is such a nice day.",
+  "exampleRu": "Такой хороший день.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sun",
+  "translation": "солнце",
+  "example": "The sun is hot.",
+  "exampleRu": "Солнце жаркое.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "talk",
+  "translation": "разговаривать",
+  "example": "We need to talk.",
+  "exampleRu": "Нам надо поговорить.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "tea",
+  "translation": "чай",
+  "example": "Would you like some tea?",
+  "exampleRu": "Хотите чаю?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "teach",
+  "translation": "учить, преподавать",
+  "example": "I teach English.",
+  "exampleRu": "Я преподаю английский.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "telephone",
+  "translation": "телефон",
+  "example": "The telephone is ringing.",
+  "exampleRu": "Телефон звонит.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "television",
+  "translation": "телевидение, телевизор",
+  "example": "We watch television.",
+  "exampleRu": "Мы смотрим телевизор.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "test",
+  "translation": "тест, проверка",
+  "example": "I passed the test.",
+  "exampleRu": "Я сдал тест.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "text",
+  "translation": "текст; сообщение",
+  "example": "Read the text aloud.",
+  "exampleRu": "Прочитай текст вслух.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "thank",
+  "translation": "благодарить",
+  "example": "Thank you very much.",
+  "exampleRu": "Большое вам спасибо.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "thanks",
+  "translation": "спасибо",
+  "example": "Thanks for your help.",
+  "exampleRu": "Спасибо за помощь.",
+  "pos": "межд.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "think",
+  "translation": "думать",
+  "example": "I think you are right.",
+  "exampleRu": "Я думаю, ты прав.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "true",
+  "translation": "правдивый, верный",
+  "example": "Is the story true?",
+  "exampleRu": "Это правдивая история?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "turn",
+  "translation": "поворачивать; очередь",
+  "example": "Turn left here.",
+  "exampleRu": "Здесь поверните налево.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "TV",
+  "translation": "телевизор",
+  "example": "Turn off the TV.",
+  "exampleRu": "Выключи телевизор.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "understand",
+  "translation": "понимать",
+  "example": "I don't understand.",
+  "exampleRu": "Я не понимаю.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "video",
+  "translation": "видео",
+  "example": "Watch this video.",
+  "exampleRu": "Посмотри это видео.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "wash",
+  "translation": "мыть, стирать",
+  "example": "Wash your hands.",
+  "exampleRu": "Помой руки.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ },
+ {
+  "level": "A1",
+  "word": "wear",
+  "translation": "носить (одежду)",
+  "example": "I wear a coat in winter.",
+  "exampleRu": "Зимой я ношу пальто.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch41 user list"
+ }
+]

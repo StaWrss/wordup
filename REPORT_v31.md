@@ -175,3 +175,15 @@ Clarified the two states of the original single Active Recall toggle:
 - Bumped the Service Worker cache key so iPhone/PWA clients request the updated interface rather than reusing the previous cached HTML.
 
 Automated checks: see current test run. Real iPhone Safari interaction/visual QA cannot be performed in this environment and must be confirmed on-device after deployment.
+
+
+## Batch26.31.5 — Active Recall input visibility fix
+
+Root cause found: an older CSS rule (`#recallEntry{display:none!important}`) was overriding the element's `hidden` state logic, so the answer field existed in the HTML but remained invisible. Removed the conflicting rule and added explicit mode-aware visibility.
+
+Changes:
+- Active Recall ON now visibly displays the translation input, a "Проверить" button, and "Не знаю".
+- Active Recall OFF still displays only "Знаю" and "Не знаю".
+- Added an explicit touch-friendly submit button for iPhone; Enter on the keyboard also submits.
+- Input uses a 16px font on mobile to avoid Safari auto-zoom.
+- The mode switch remains unchanged.

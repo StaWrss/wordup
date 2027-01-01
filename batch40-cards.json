@@ -1,0 +1,1091 @@
+[
+ {
+  "level": "A1",
+  "word": "May",
+  "translation": "май",
+  "example": "My birthday is in May.",
+  "exampleRu": "Мой день рождения в мае.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "March",
+  "translation": "март",
+  "example": "My birthday is in March.",
+  "exampleRu": "Мой день рождения в марте.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "five",
+  "translation": "пять",
+  "example": "The number is five.",
+  "exampleRu": "Это число 5.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "eight",
+  "translation": "восемь",
+  "example": "The number is eight.",
+  "exampleRu": "Это число 8.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "nine",
+  "translation": "девять",
+  "example": "The number is nine.",
+  "exampleRu": "Это число 9.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "eleven",
+  "translation": "одиннадцать",
+  "example": "The number is eleven.",
+  "exampleRu": "Это число 11.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "twelve",
+  "translation": "двенадцать",
+  "example": "The number is twelve.",
+  "exampleRu": "Это число 12.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "thirteen",
+  "translation": "тринадцать",
+  "example": "The number is thirteen.",
+  "exampleRu": "Это число 13.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fifteen",
+  "translation": "пятнадцать",
+  "example": "The number is fifteen.",
+  "exampleRu": "Это число 15.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sixteen",
+  "translation": "шестнадцать",
+  "example": "The number is sixteen.",
+  "exampleRu": "Это число 16.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "seventeen",
+  "translation": "семнадцать",
+  "example": "The number is seventeen.",
+  "exampleRu": "Это число 17.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "eighteen",
+  "translation": "восемнадцать",
+  "example": "The number is eighteen.",
+  "exampleRu": "Это число 18.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "nineteen",
+  "translation": "девятнадцать",
+  "example": "The number is nineteen.",
+  "exampleRu": "Это число 19.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "six",
+  "translation": "шесть",
+  "example": "The number is six.",
+  "exampleRu": "Это число 6.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "seven",
+  "translation": "семь",
+  "example": "The number is seven.",
+  "exampleRu": "Это число 7.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ten",
+  "translation": "десять",
+  "example": "The number is ten.",
+  "exampleRu": "Это число 10.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "twenty",
+  "translation": "двадцать",
+  "example": "The number is twenty.",
+  "exampleRu": "Это число 20.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "thirty",
+  "translation": "тридцать",
+  "example": "The number is thirty.",
+  "exampleRu": "Это число 30.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "forty",
+  "translation": "сорок",
+  "example": "The number is forty.",
+  "exampleRu": "Это число 40.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fifty",
+  "translation": "пятьдесят",
+  "example": "The number is fifty.",
+  "exampleRu": "Это число 50.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "sixty",
+  "translation": "шестьдесят",
+  "example": "The number is sixty.",
+  "exampleRu": "Это число 60.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "seventy",
+  "translation": "семьдесят",
+  "example": "The number is seventy.",
+  "exampleRu": "Это число 70.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "eighty",
+  "translation": "восемьдесят",
+  "example": "The number is eighty.",
+  "exampleRu": "Это число 80.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ninety",
+  "translation": "девяносто",
+  "example": "The number is ninety.",
+  "exampleRu": "Это число 90.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "a",
+  "translation": "неопределённый артикль",
+  "example": "I have a dog.",
+  "exampleRu": "У меня есть собака.",
+  "pos": "арт.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "an",
+  "translation": "артикль перед гласным",
+  "example": "It is an egg.",
+  "exampleRu": "Это яйцо.",
+  "pos": "арт.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "the",
+  "translation": "определённый артикль",
+  "example": "Close the door.",
+  "exampleRu": "Закрой дверь.",
+  "pos": "арт.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "I",
+  "translation": "я",
+  "example": "I live here.",
+  "exampleRu": "Я живу здесь.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "you",
+  "translation": "ты, вы",
+  "example": "You are right.",
+  "exampleRu": "Ты прав.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "he",
+  "translation": "он",
+  "example": "He is my brother.",
+  "exampleRu": "Он мой брат.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "she",
+  "translation": "она",
+  "example": "She can swim.",
+  "exampleRu": "Она умеет плавать.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "it",
+  "translation": "оно, это",
+  "example": "It is cold.",
+  "exampleRu": "Холодно.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "we",
+  "translation": "мы",
+  "example": "We are friends.",
+  "exampleRu": "Мы друзья.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "they",
+  "translation": "они",
+  "example": "They live in London.",
+  "exampleRu": "Они живут в Лондоне.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "me",
+  "translation": "меня, мне",
+  "example": "Call me.",
+  "exampleRu": "Позвони мне.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "him",
+  "translation": "его, ему",
+  "example": "I know him.",
+  "exampleRu": "Я его знаю.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "her",
+  "translation": "её, ей",
+  "example": "I like her.",
+  "exampleRu": "Она мне нравится.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "us",
+  "translation": "нас, нам",
+  "example": "Help us.",
+  "exampleRu": "Помогите нам.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "them",
+  "translation": "их, им",
+  "example": "Ask them.",
+  "exampleRu": "Спроси их.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "my",
+  "translation": "мой",
+  "example": "This is my bag.",
+  "exampleRu": "Это моя сумка.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "your",
+  "translation": "твой, ваш",
+  "example": "Is this your pen?",
+  "exampleRu": "Это твоя ручка?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "his",
+  "translation": "его",
+  "example": "His car is new.",
+  "exampleRu": "Его машина новая.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "its",
+  "translation": "его, её (о предмете)",
+  "example": "The dog ate its food.",
+  "exampleRu": "Собака съела свой корм.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "our",
+  "translation": "наш",
+  "example": "Our house is small.",
+  "exampleRu": "Наш дом маленький.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "their",
+  "translation": "их",
+  "example": "Their son is five.",
+  "exampleRu": "Их сыну пять лет.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "hers",
+  "translation": "её (без сущ.)",
+  "example": "The bag is hers.",
+  "exampleRu": "Эта сумка её.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "yours",
+  "translation": "твой, ваш (без сущ.)",
+  "example": "Is it yours?",
+  "exampleRu": "Это твоё?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ours",
+  "translation": "наш (без сущ.)",
+  "example": "The win is ours.",
+  "exampleRu": "Победа наша.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "theirs",
+  "translation": "их (без сущ.)",
+  "example": "The house is theirs.",
+  "exampleRu": "Этот дом их.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "myself",
+  "translation": "себя, сам",
+  "example": "I did it myself.",
+  "exampleRu": "Я сделал это сам.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "yourself",
+  "translation": "себя, сам (ты)",
+  "example": "Help yourself.",
+  "exampleRu": "Угощайся.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "himself",
+  "translation": "сам (он)",
+  "example": "He cooked it himself.",
+  "exampleRu": "Он сам это приготовил.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "herself",
+  "translation": "сама",
+  "example": "She taught herself.",
+  "exampleRu": "Она научилась сама.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "itself",
+  "translation": "сам по себе",
+  "example": "The door opened by itself.",
+  "exampleRu": "Дверь открылась сама.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ourselves",
+  "translation": "сами (мы)",
+  "example": "We built it ourselves.",
+  "exampleRu": "Мы сами это построили.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "themselves",
+  "translation": "сами (они)",
+  "example": "They did it themselves.",
+  "exampleRu": "Они сделали это сами.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "this",
+  "translation": "этот",
+  "example": "This is my room.",
+  "exampleRu": "Это моя комната.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "that",
+  "translation": "тот",
+  "example": "Who is that man?",
+  "exampleRu": "Кто тот мужчина?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "these",
+  "translation": "эти",
+  "example": "These shoes are new.",
+  "exampleRu": "Эти туфли новые.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "those",
+  "translation": "те",
+  "example": "Those birds are big.",
+  "exampleRu": "Те птицы большие.",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "what",
+  "translation": "что, какой",
+  "example": "What is your name?",
+  "exampleRu": "Как тебя зовут?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "who",
+  "translation": "кто",
+  "example": "Who is there?",
+  "exampleRu": "Кто там?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "which",
+  "translation": "который",
+  "example": "Which colour do you like?",
+  "exampleRu": "Какой цвет тебе нравится?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "where",
+  "translation": "где, куда",
+  "example": "Where are you going?",
+  "exampleRu": "Куда ты идёшь?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "when",
+  "translation": "когда",
+  "example": "When is the party?",
+  "exampleRu": "Когда вечеринка?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "why",
+  "translation": "почему",
+  "example": "Why are you sad?",
+  "exampleRu": "Почему ты грустишь?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "how",
+  "translation": "как",
+  "example": "How are you?",
+  "exampleRu": "Как дела?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "be",
+  "translation": "быть",
+  "example": "I want to be a doctor.",
+  "exampleRu": "Я хочу быть врачом.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "am",
+  "translation": "есть (форма be с I)",
+  "example": "I am happy.",
+  "exampleRu": "Я счастлив.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "have",
+  "translation": "иметь",
+  "example": "I have two cats.",
+  "exampleRu": "У меня две кошки.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "do",
+  "translation": "делать",
+  "example": "What do you do?",
+  "exampleRu": "Чем ты занимаешься?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "go",
+  "translation": "идти, ехать",
+  "example": "Let's go home.",
+  "exampleRu": "Пойдём домой.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "cannot",
+  "translation": "не мочь",
+  "example": "I cannot come.",
+  "exampleRu": "Я не могу прийти.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "will",
+  "translation": "будет (буд. время)",
+  "example": "I will call you.",
+  "exampleRu": "Я тебе позвоню.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "must",
+  "translation": "должен",
+  "example": "You must stop.",
+  "exampleRu": "Ты должен остановиться.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "shall",
+  "translation": "не ... ли (предложение)",
+  "example": "Shall we dance?",
+  "exampleRu": "Потанцуем?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "should",
+  "translation": "следует",
+  "example": "You should rest.",
+  "exampleRu": "Тебе следует отдохнуть.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "could",
+  "translation": "мог бы",
+  "example": "Could you help me?",
+  "exampleRu": "Не могли бы вы помочь?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "in",
+  "translation": "в",
+  "example": "The key is in the box.",
+  "exampleRu": "Ключ в коробке.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "into",
+  "translation": "внутрь",
+  "example": "He went into the room.",
+  "exampleRu": "Он вошёл в комнату.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "to",
+  "translation": "к, в",
+  "example": "I go to school.",
+  "exampleRu": "Я хожу в школу.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "of",
+  "translation": "из; (родительный)",
+  "example": "A cup of tea.",
+  "exampleRu": "Чашка чая.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "on",
+  "translation": "на",
+  "example": "The book is on the table.",
+  "exampleRu": "Книга на столе.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "for",
+  "translation": "для",
+  "example": "This is for you.",
+  "exampleRu": "Это для тебя.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "from",
+  "translation": "из, от",
+  "example": "I am from Russia.",
+  "exampleRu": "Я из России.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "with",
+  "translation": "с",
+  "example": "Come with me.",
+  "exampleRu": "Пойдём со мной.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "by",
+  "translation": "у; посредством",
+  "example": "Sit by the window.",
+  "exampleRu": "Сядь у окна.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "at",
+  "translation": "в, у",
+  "example": "Meet me at six.",
+  "exampleRu": "Встретимся в шесть.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "up",
+  "translation": "вверх",
+  "example": "Please stand up.",
+  "exampleRu": "Пожалуйста, встаньте.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "down",
+  "translation": "вниз",
+  "example": "Please sit down.",
+  "exampleRu": "Пожалуйста, садитесь.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "out",
+  "translation": "наружу",
+  "example": "He went out for a walk.",
+  "exampleRu": "Он вышел на прогулку.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "off",
+  "translation": "выключено; прочь",
+  "example": "Turn off the light.",
+  "exampleRu": "Выключи свет.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "over",
+  "translation": "над; закончено",
+  "example": "The lesson is over.",
+  "exampleRu": "Урок окончен.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "around",
+  "translation": "вокруг",
+  "example": "We walked around the lake.",
+  "exampleRu": "Мы обошли озеро.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "near",
+  "translation": "около",
+  "example": "I live near the park.",
+  "exampleRu": "Я живу возле парка.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "or",
+  "translation": "или",
+  "example": "Tea or coffee?",
+  "exampleRu": "Чай или кофе?",
+  "pos": "союз",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "not",
+  "translation": "не",
+  "example": "I am not tired.",
+  "exampleRu": "Я не устал.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "so",
+  "translation": "так; поэтому",
+  "example": "I am so happy.",
+  "exampleRu": "Я так счастлив.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "than",
+  "translation": "чем",
+  "example": "He is taller than me.",
+  "exampleRu": "Он выше меня.",
+  "pos": "союз",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "well",
+  "translation": "хорошо",
+  "example": "You speak well.",
+  "exampleRu": "Ты хорошо говоришь.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "there",
+  "translation": "там",
+  "example": "Your bag is there.",
+  "exampleRu": "Твоя сумка там.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "then",
+  "translation": "тогда, потом",
+  "example": "Eat, then go.",
+  "exampleRu": "Поешь, потом иди.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "else",
+  "translation": "ещё, другой",
+  "example": "What else?",
+  "exampleRu": "Что ещё?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "ever",
+  "translation": "когда-либо",
+  "example": "Have you ever been there?",
+  "exampleRu": "Ты когда-нибудь там был?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "once",
+  "translation": "однажды, один раз",
+  "example": "I was there once.",
+  "exampleRu": "Я был там однажды.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "twice",
+  "translation": "дважды",
+  "example": "Call twice.",
+  "exampleRu": "Позвони дважды.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "any",
+  "translation": "любой",
+  "example": "Do you have any milk?",
+  "exampleRu": "У тебя есть молоко?",
+  "pos": "мест.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "one",
+  "translation": "один",
+  "example": "I have one sister.",
+  "exampleRu": "У меня одна сестра.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "two",
+  "translation": "два",
+  "example": "Two tickets, please.",
+  "exampleRu": "Два билета, пожалуйста.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "three",
+  "translation": "три",
+  "example": "He has three dogs.",
+  "exampleRu": "У него три собаки.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "four",
+  "translation": "четыре",
+  "example": "The table has four legs.",
+  "exampleRu": "У стола четыре ножки.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "zero",
+  "translation": "ноль",
+  "example": "It is zero degrees.",
+  "exampleRu": "Сейчас ноль градусов.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "hundred",
+  "translation": "сто",
+  "example": "A hundred people came.",
+  "exampleRu": "Пришло сто человек.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "million",
+  "translation": "миллион",
+  "example": "A million stars.",
+  "exampleRu": "Миллион звёзд.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "second",
+  "translation": "второй; секунда",
+  "example": "Take the second street.",
+  "exampleRu": "Сверните на вторую улицу.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "fifth",
+  "translation": "пятый",
+  "example": "Today is the fifth.",
+  "exampleRu": "Сегодня пятое.",
+  "pos": "числ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "time",
+  "translation": "время",
+  "example": "What time is it?",
+  "exampleRu": "Который час?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "people",
+  "translation": "люди",
+  "example": "Many people came.",
+  "exampleRu": "Пришло много людей.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "age",
+  "translation": "возраст",
+  "example": "What is your age?",
+  "exampleRu": "Сколько вам лет?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "air",
+  "translation": "воздух",
+  "example": "I need fresh air.",
+  "exampleRu": "Мне нужен свежий воздух.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ },
+ {
+  "level": "A1",
+  "word": "person",
+  "translation": "человек",
+  "example": "She is a kind person.",
+  "exampleRu": "Она добрый человек.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch40 user list"
+ }
+]

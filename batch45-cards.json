@@ -1,0 +1,605 @@
+[
+  {
+    "level": "A2",
+    "word": "annoyed",
+    "translation": "раздражённый; недовольный",
+    "example": "She was annoyed by the constant noise.",
+    "exampleRu": "Её раздражал постоянный шум.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "annoying",
+    "translation": "раздражающий; надоедливый",
+    "example": "That alarm makes an annoying sound.",
+    "exampleRu": "Этот будильник издаёт раздражающий звук.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "backwards",
+    "translation": "назад; задом наперёд",
+    "example": "He took two steps backwards.",
+    "exampleRu": "Он сделал два шага назад.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "confidently",
+    "translation": "уверенно",
+    "example": "She answered the questions confidently.",
+    "exampleRu": "Она уверенно ответила на вопросы.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "curiously",
+    "translation": "с любопытством; странным образом",
+    "example": "He looked curiously at the old photograph.",
+    "exampleRu": "Он с любопытством посмотрел на старую фотографию.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "embarrassing",
+    "translation": "неловкий; смущающий",
+    "example": "It was an embarrassing mistake.",
+    "exampleRu": "Это была неловкая ошибка.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "fairly",
+    "translation": "довольно; достаточно; справедливо",
+    "example": "The test was fairly difficult.",
+    "exampleRu": "Тест был довольно сложным.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "firmly",
+    "translation": "твёрдо; решительно",
+    "example": "She firmly refused to change her answer.",
+    "exampleRu": "Она твёрдо отказалась менять свой ответ.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "forever",
+    "translation": "навсегда; постоянно",
+    "example": "I will remember this day forever.",
+    "exampleRu": "Я буду помнить этот день всегда.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "gently",
+    "translation": "мягко; осторожно",
+    "example": "Please close the door gently.",
+    "exampleRu": "Пожалуйста, закрой дверь осторожно.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "mostly",
+    "translation": "в основном; большей частью",
+    "example": "The audience was mostly young people.",
+    "exampleRu": "Зрители были в основном молодыми людьми.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "neatly",
+    "translation": "аккуратно",
+    "example": "She folded the clothes neatly.",
+    "exampleRu": "Она аккуратно сложила одежду.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "politely",
+    "translation": "вежливо",
+    "example": "He politely asked them to wait.",
+    "exampleRu": "Он вежливо попросил их подождать.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "weekly",
+    "translation": "еженедельно; еженедельный",
+    "example": "We have a weekly team meeting.",
+    "exampleRu": "У нас еженедельная командная встреча.",
+    "pos": "нареч.; прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "widely",
+    "translation": "широко; повсеместно",
+    "example": "The book is widely read in schools.",
+    "exampleRu": "Эту книгу широко читают в школах.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "C1",
+    "word": "agony",
+    "translation": "мучение; сильная боль",
+    "example": "Waiting for the results was pure agony.",
+    "exampleRu": "Ожидание результатов было настоящим мучением.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "alert",
+    "translation": "бдительный; предупреждение",
+    "example": "Stay alert when crossing the busy road.",
+    "exampleRu": "Будь внимателен, переходя оживлённую дорогу.",
+    "pos": "прил.; сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "amazed",
+    "translation": "изумлённый; поражённый",
+    "example": "We were amazed by the view from the hill.",
+    "exampleRu": "Мы были поражены видом с холма.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "amusement",
+    "translation": "развлечение; веселье",
+    "example": "To everyone’s amusement, the dog stole a slipper.",
+    "exampleRu": "К общему веселью собака украла тапок.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "annoyance",
+    "translation": "раздражение",
+    "example": "She sighed with annoyance.",
+    "exampleRu": "Она раздражённо вздохнула.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "apologetic",
+    "translation": "извиняющийся; виноватый",
+    "example": "He sounded apologetic about the delay.",
+    "exampleRu": "В его голосе слышалось сожаление из-за задержки.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "barefoot",
+    "translation": "босиком",
+    "example": "The children ran barefoot across the grass.",
+    "exampleRu": "Дети пробежали босиком по траве.",
+    "pos": "прил.; нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "beloved",
+    "translation": "любимый; дорогой",
+    "example": "The town held a concert for its beloved teacher.",
+    "exampleRu": "Город устроил концерт в честь всеми любимого учителя.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "berry",
+    "translation": "ягода",
+    "example": "She added a handful of berries to the bowl.",
+    "exampleRu": "Она добавила в миску горсть ягод.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "bitterly",
+    "translation": "горько; крайне",
+    "example": "He bitterly regretted his decision.",
+    "exampleRu": "Он горько сожалел о своём решении.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "calculator",
+    "translation": "калькулятор",
+    "example": "You can use a calculator for this exercise.",
+    "exampleRu": "Для этого упражнения можно использовать калькулятор.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "canoe",
+    "translation": "каноэ; гребная лодка",
+    "example": "They crossed the lake in a canoe.",
+    "exampleRu": "Они пересекли озеро на каноэ.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "carve",
+    "translation": "вырезать; вырезать по дереву",
+    "example": "He learned to carve small figures from wood.",
+    "exampleRu": "Он научился вырезать из дерева маленькие фигурки.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "certificate",
+    "translation": "сертификат; свидетельство",
+    "example": "You receive a certificate after completing the course.",
+    "exampleRu": "После окончания курса ты получишь сертификат.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "chilly",
+    "translation": "прохладный; зябкий",
+    "example": "It was a chilly morning, so I wore a coat.",
+    "exampleRu": "Утро было прохладным, поэтому я надел пальто.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "choir",
+    "translation": "хор",
+    "example": "She sings in the school choir.",
+    "exampleRu": "Она поёт в школьном хоре.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "clap",
+    "translation": "хлопать в ладоши",
+    "example": "Everyone began to clap after the performance.",
+    "exampleRu": "После выступления все начали хлопать.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "clumsy",
+    "translation": "неуклюжий",
+    "example": "I felt clumsy carrying all those boxes.",
+    "exampleRu": "Я чувствовал себя неуклюжим, неся все эти коробки.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "coastline",
+    "translation": "береговая линия",
+    "example": "The storm damaged several villages along the coastline.",
+    "exampleRu": "Шторм повредил несколько деревень вдоль береговой линии.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "comic",
+    "translation": "комикс; комический",
+    "example": "He bought a comic at the station.",
+    "exampleRu": "Он купил комикс на станции.",
+    "pos": "сущ.; прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "crack",
+    "translation": "трещина; трескаться",
+    "example": "There is a small crack in the window.",
+    "exampleRu": "В окне есть небольшая трещина.",
+    "pos": "сущ.; гл.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "crew",
+    "translation": "экипаж; команда",
+    "example": "The film crew arrived early in the morning.",
+    "exampleRu": "Съёмочная группа приехала рано утром.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "cruelty",
+    "translation": "жестокость",
+    "example": "The organisation campaigns against animal cruelty.",
+    "exampleRu": "Организация выступает против жестокого обращения с животными.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "daring",
+    "translation": "смелый; рискованный",
+    "example": "It was a daring decision to start the business alone.",
+    "exampleRu": "Начать бизнес в одиночку было смелым решением.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "dawn",
+    "translation": "рассвет",
+    "example": "We left the house at dawn.",
+    "exampleRu": "Мы вышли из дома на рассвете.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "deadly",
+    "translation": "смертельный; чрезвычайно опасный",
+    "example": "The disease can be deadly without treatment.",
+    "exampleRu": "Без лечения эта болезнь может быть смертельной.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "disgust",
+    "translation": "отвращение",
+    "example": "The smell filled her with disgust.",
+    "exampleRu": "Запах вызвал у неё отвращение.",
+    "pos": "сущ.; гл.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "disgusting",
+    "translation": "отвратительный",
+    "example": "The kitchen was in a disgusting state.",
+    "exampleRu": "Кухня была в отвратительном состоянии.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "divorce",
+    "translation": "развод; разводиться",
+    "example": "Their divorce was finalized last year.",
+    "exampleRu": "Их развод официально завершился в прошлом году.",
+    "pos": "сущ.; гл.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "dull",
+    "translation": "скучный; тусклый; тупой",
+    "example": "The lecture was useful but a little dull.",
+    "exampleRu": "Лекция была полезной, но немного скучной.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "earnest",
+    "translation": "серьёзный; искренний",
+    "example": "They made an earnest effort to solve the problem.",
+    "exampleRu": "Они предприняли серьёзную попытку решить проблему.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "earnings",
+    "translation": "заработок; доходы",
+    "example": "Her monthly earnings increased this year.",
+    "exampleRu": "В этом году её ежемесячный заработок вырос.",
+    "pos": "сущ. мн.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "efficiency",
+    "translation": "эффективность; производительность",
+    "example": "The new system improved office efficiency.",
+    "exampleRu": "Новая система повысила эффективность работы офиса.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "elegant",
+    "translation": "элегантный; изящный",
+    "example": "The building has a simple but elegant design.",
+    "exampleRu": "У здания простой, но изящный дизайн.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "endurance",
+    "translation": "выносливость; стойкость",
+    "example": "Long-distance cycling requires patience and endurance.",
+    "exampleRu": "Езда на длинные дистанции требует терпения и выносливости.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "enjoyment",
+    "translation": "удовольствие; наслаждение",
+    "example": "The park is open for everyone’s enjoyment.",
+    "exampleRu": "Парк открыт, чтобы каждый мог им наслаждаться.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "exhausted",
+    "translation": "измученный; совершенно уставший",
+    "example": "After the long journey, we were exhausted.",
+    "exampleRu": "После долгого путешествия мы были совершенно измотаны.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "A2",
+    "word": "flavour",
+    "translation": "вкус; аромат",
+    "example": "Fresh herbs give the soup more flavour.",
+    "exampleRu": "Свежая зелень придаёт супу более насыщенный вкус.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "fluent",
+    "translation": "бегло говорящий; свободно владеющий языком",
+    "example": "She is fluent in English and German.",
+    "exampleRu": "Она свободно говорит по-английски и по-немецки.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "fond",
+    "translation": "любящий; испытывающий симпатию",
+    "example": "He is very fond of classical music.",
+    "exampleRu": "Он очень любит классическую музыку.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "furious",
+    "translation": "в ярости; разгневанный",
+    "example": "She was furious when she found out the truth.",
+    "exampleRu": "Она была в ярости, когда узнала правду.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "gathering",
+    "translation": "собрание; встреча",
+    "example": "We are having a family gathering on Sunday.",
+    "exampleRu": "В воскресенье у нас будет семейная встреча.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "harmless",
+    "translation": "безвредный; безобидный",
+    "example": "The insect looks frightening but is harmless.",
+    "exampleRu": "Насекомое выглядит пугающе, но оно безвредно.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "hesitation",
+    "translation": "колебание; нерешительность",
+    "example": "She agreed without hesitation.",
+    "exampleRu": "Она согласилась без колебаний.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "homeless",
+    "translation": "бездомный",
+    "example": "The charity provides meals for homeless people.",
+    "exampleRu": "Благотворительная организация предоставляет еду бездомным.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "ignorance",
+    "translation": "невежество; незнание",
+    "example": "Ignorance of the rules is not an excuse.",
+    "exampleRu": "Незнание правил не является оправданием.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "innocent",
+    "translation": "невиновный; невинный",
+    "example": "The court found him innocent of the charge.",
+    "exampleRu": "Суд признал его невиновным по этому обвинению.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "irritation",
+    "translation": "раздражение; раздражённость",
+    "example": "The constant noise caused considerable irritation.",
+    "exampleRu": "Постоянный шум вызвал сильное раздражение.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B2",
+    "word": "interior",
+    "translation": "внутреннее пространство; интерьер",
+    "example": "The hotel has a bright, modern interior.",
+    "exampleRu": "В отеле светлый современный интерьер.",
+    "pos": "сущ.; прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "irritate",
+    "translation": "раздражать",
+    "example": "Bright lights can irritate your eyes.",
+    "exampleRu": "Яркий свет может раздражать глаза.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "irritated",
+    "translation": "раздражённый",
+    "example": "He sounded irritated during the call.",
+    "exampleRu": "Во время звонка он звучал раздражённо.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  },
+  {
+    "level": "B1",
+    "word": "lively",
+    "translation": "оживлённый; энергичный",
+    "example": "The market is lively on Saturday mornings.",
+    "exampleRu": "По субботам утром на рынке оживлённо.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch45 curated expansion"
+  }
+]

@@ -15,7 +15,7 @@ Without `--promote`, all outputs are staging files only. `candidates.json` recor
 
 `word/headword/lemma`, `translation/russian/ru`, `pos/part_of_speech`, `level/cefr`, `definition/gloss`, `example/example_en`, `example_ru/exampleRu`, `source/provenance`, `frequency/freq/zipf`.
 
-CEFR values must be one of A1, A2, B1, B2, C1, C2. Unknown values stay null and cannot be promoted. POS aliases map common English labels to the application's Russian POS labels. Existing cards are checked by normalized `word + pos`; homographs with different POS are allowed. A repeated translation is not treated as a duplicate because polysemy and translation ambiguity need sense-level review.
+CEFR values must be one of A1, A2, B1, B2, C1, C2. Unknown values stay null and cannot be promoted. POS aliases map common English labels to the application's Russian POS labels. Existing cards are checked by normalized headword as well as `word + pos`. The application currently keys learning progress by headword, so a second active card with the same spelling but another POS would share its schedule and history. Such candidates are held for manual review and must not be promoted until the app has a sense-aware progress key. A repeated translation is not treated as a duplicate because polysemy and translation ambiguity need sense-level review.
 
 ## Quality gate
 

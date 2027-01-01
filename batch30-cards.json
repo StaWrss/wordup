@@ -1,0 +1,992 @@
+[
+  {
+    "level": "A2",
+    "word": "forgetful",
+    "translation": "забывчивый",
+    "example": "I'm forgetful when I'm tired.",
+    "exampleRu": "Когда я устаю, я становлюсь забывчивым.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "stranger",
+    "translation": "незнакомец",
+    "example": "Never share personal details with a stranger.",
+    "exampleRu": "Никогда не делись личными данными с незнакомцем.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "supportive",
+    "translation": "поддерживающий; оказывающий поддержку",
+    "example": "She has a supportive family.",
+    "exampleRu": "У неё поддерживающая семья.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A1",
+    "word": "helmet",
+    "translation": "шлем; каска",
+    "example": "You should wear a helmet when cycling.",
+    "exampleRu": "Во время езды на велосипеде нужно надевать шлем.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A1",
+    "word": "thunder",
+    "translation": "гром",
+    "example": "We heard thunder during the storm.",
+    "exampleRu": "Во время грозы мы услышали гром.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "cabin",
+    "translation": "домик; кабина",
+    "example": "We rented a cabin near the lake.",
+    "exampleRu": "Мы арендовали домик возле озера.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "dusty",
+    "translation": "пыльный",
+    "example": "The old shelves were dusty.",
+    "exampleRu": "Старые полки были пыльными.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "remote",
+    "translation": "удалённый; дистанционный",
+    "example": "They live in a remote mountain village.",
+    "exampleRu": "Они живут в отдалённой горной деревне.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "slippery",
+    "translation": "скользкий",
+    "example": "The pavement is slippery after the rain.",
+    "exampleRu": "После дождя тротуар скользкий.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "spare",
+    "translation": "запасной; свободный",
+    "example": "Do you have a spare key?",
+    "exampleRu": "У тебя есть запасной ключ?",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "A2",
+    "word": "stubborn",
+    "translation": "упрямый",
+    "example": "My little brother can be very stubborn.",
+    "exampleRu": "Мой младший брат бывает очень упрямым.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "primary",
+    "translation": "главный; основной; начальный",
+    "example": "Our primary concern is public safety.",
+    "exampleRu": "Наша главная забота — общественная безопасность.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "expenditure",
+    "translation": "расходы; затраты",
+    "example": "Public expenditure on education has increased.",
+    "exampleRu": "Государственные расходы на образование выросли.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "thereby",
+    "translation": "тем самым; таким образом",
+    "example": "The changes reduced waste, thereby lowering costs.",
+    "exampleRu": "Изменения сократили отходы и тем самым снизили расходы.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "drop out",
+    "translation": "бросать учёбу; выбывать",
+    "example": "He decided not to drop out of university.",
+    "exampleRu": "Он решил не бросать университет.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "fall behind",
+    "translation": "отставать",
+    "example": "If you miss classes, you may fall behind.",
+    "exampleRu": "Если пропускать занятия, можно отстать.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "hold back",
+    "translation": "сдерживать; удерживать",
+    "example": "Strict rules can hold back progress.",
+    "exampleRu": "Строгие правила могут сдерживать прогресс.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "set aside",
+    "translation": "откладывать; выделять",
+    "example": "Try to set aside some time for reading.",
+    "exampleRu": "Постарайся выделить время на чтение.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "brush up on",
+    "translation": "освежить знания; подтянуть",
+    "example": "I need to brush up on my German before the trip.",
+    "exampleRu": "Перед поездкой мне нужно освежить знания немецкого.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "cut back on",
+    "translation": "сокращать; уменьшать потребление",
+    "example": "The family is trying to cut back on spending.",
+    "exampleRu": "Семья пытается сократить расходы.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "do away with",
+    "translation": "отменять; избавляться от",
+    "example": "The school decided to do away with the old rule.",
+    "exampleRu": "Школа решила отменить старое правило.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "draw up",
+    "translation": "составлять; подготавливать документ",
+    "example": "The lawyers will draw up a new agreement.",
+    "exampleRu": "Юристы подготовят новое соглашение.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "get around to",
+    "translation": "находить время, чтобы наконец сделать",
+    "example": "I will get around to reading that book.",
+    "exampleRu": "Я наконец найду время прочитать эту книгу.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "keep an eye on",
+    "translation": "присматривать; следить за",
+    "example": "Could you keep an eye on my bag?",
+    "exampleRu": "Не мог бы ты присмотреть за моей сумкой?",
+    "pos": "фраза",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "look down on",
+    "translation": "смотреть свысока; презирать",
+    "example": "You should never look down on other people.",
+    "exampleRu": "Никогда не следует смотреть на других свысока.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "miss out on",
+    "translation": "упускать; лишаться возможности",
+    "example": "Don't miss out on this opportunity.",
+    "exampleRu": "Не упусти эту возможность.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "opt for",
+    "translation": "выбирать; отдавать предпочтение",
+    "example": "Many students opt for online courses.",
+    "exampleRu": "Многие студенты выбирают онлайн-курсы.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "set out",
+    "translation": "отправляться; излагать; ставить цель",
+    "example": "The report will set out the main objectives.",
+    "exampleRu": "В отчёте изложены основные цели.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "wind up",
+    "translation": "заканчивать; в итоге оказываться",
+    "example": "We will wind up discussing the issue for hours.",
+    "exampleRu": "В итоге мы обсуждали этот вопрос часами.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "yield to",
+    "translation": "уступать; поддаваться",
+    "example": "The government refused to yield to pressure.",
+    "exampleRu": "Правительство отказалось уступить давлению.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "eminent",
+    "translation": "выдающийся; известный",
+    "example": "The conference invited several eminent scientists.",
+    "exampleRu": "На конференцию пригласили нескольких выдающихся учёных.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "proficient",
+    "translation": "умелый; владеющий навыком",
+    "example": "Applicants must be proficient in English.",
+    "exampleRu": "Кандидаты должны хорошо владеть английским.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "rationale",
+    "translation": "обоснование; логика",
+    "example": "The report explains the rationale behind the reform.",
+    "exampleRu": "В отчёте объясняется логика реформы.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "vigilant",
+    "translation": "бдительный; настороженный",
+    "example": "Staff must remain vigilant against fraud.",
+    "exampleRu": "Сотрудники должны сохранять бдительность в отношении мошенничества.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "volatile",
+    "translation": "нестабильный; изменчивый",
+    "example": "The region has a volatile political climate.",
+    "exampleRu": "В регионе нестабильная политическая обстановка.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "withstand",
+    "translation": "выдерживать; противостоять",
+    "example": "The bridge was built to withstand strong winds.",
+    "exampleRu": "Мост построили так, чтобы он выдерживал сильный ветер.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "anticipation",
+    "translation": "ожидание; предвкушение",
+    "example": "There was a sense of anticipation before the announcement.",
+    "exampleRu": "Перед объявлением чувствовалось напряжённое ожидание.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "apprehension",
+    "translation": "тревога; опасение",
+    "example": "She approached the interview with some apprehension.",
+    "exampleRu": "Она шла на собеседование с некоторым волнением.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "cohesion",
+    "translation": "сплочённость; связность",
+    "example": "Shared goals can improve team cohesion.",
+    "exampleRu": "Общие цели могут укрепить сплочённость команды.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "contradiction",
+    "translation": "противоречие",
+    "example": "There is a clear contradiction between the two statements.",
+    "exampleRu": "Между двумя утверждениями есть явное противоречие.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "doctrine",
+    "translation": "доктрина; учение",
+    "example": "The policy was based on an outdated economic doctrine.",
+    "exampleRu": "Политика основывалась на устаревшей экономической доктрине.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "ethics",
+    "translation": "этика; моральные принципы",
+    "example": "Medical ethics guide professional decisions.",
+    "exampleRu": "Медицинская этика направляет профессиональные решения.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "expertise",
+    "translation": "экспертные знания; компетентность",
+    "example": "The project requires expertise in data analysis.",
+    "exampleRu": "Для проекта нужны экспертные знания в анализе данных.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "inclination",
+    "translation": "склонность; желание",
+    "example": "He has little inclination to take unnecessary risks.",
+    "exampleRu": "Он не склонен идти на ненужный риск.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "intuition",
+    "translation": "интуиция",
+    "example": "Her intuition proved to be correct.",
+    "exampleRu": "Её интуиция оказалась верной.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "magnitude",
+    "translation": "масштаб; величина",
+    "example": "The magnitude of the economic problem became clear.",
+    "exampleRu": "Масштаб экономической проблемы стал очевиден.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "misconception",
+    "translation": "заблуждение; ошибочное представление",
+    "example": "The lesson challenges a common misconception.",
+    "exampleRu": "Этот урок опровергает распространённое заблуждение.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "protocol",
+    "translation": "протокол; установленный порядок",
+    "example": "All visitors must follow the security protocol.",
+    "exampleRu": "Все посетители должны соблюдать протокол безопасности.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "provision",
+    "translation": "положение; обеспечение; предоставление",
+    "example": "The agreement includes a provision for annual review.",
+    "exampleRu": "Соглашение содержит положение о ежегодном пересмотре.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "relevance",
+    "translation": "актуальность; значимость",
+    "example": "The committee questioned the relevance of the data.",
+    "exampleRu": "Комитет усомнился в актуальности этих данных.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "remedy",
+    "translation": "средство исправления; устранять",
+    "example": "There is no simple remedy for the problem.",
+    "exampleRu": "Для этой проблемы нет простого решения.",
+    "pos": "сущ./гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "restriction",
+    "translation": "ограничение",
+    "example": "The new restrictions will affect international travel.",
+    "exampleRu": "Новые ограничения повлияют на международные поездки.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "significance",
+    "translation": "значение; важность",
+    "example": "Researchers explained the significance of the discovery.",
+    "exampleRu": "Исследователи объяснили значение этого открытия.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "substitute",
+    "translation": "замена; заменять",
+    "example": "You can substitute honey for sugar.",
+    "exampleRu": "Можно заменить сахар мёдом.",
+    "pos": "сущ./гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "tendency",
+    "translation": "тенденция; склонность",
+    "example": "There is a growing tendency to work remotely.",
+    "exampleRu": "Растёт тенденция работать удалённо.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "threshold",
+    "translation": "порог; предельное значение",
+    "example": "The income is just above the tax threshold.",
+    "exampleRu": "Доход лишь немного превышает налоговый порог.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "tedious",
+    "translation": "утомительный; нудный",
+    "example": "Checking every entry manually is tedious work.",
+    "exampleRu": "Проверять каждую запись вручную — утомительная работа.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "C1",
+    "word": "vulnerable",
+    "translation": "уязвимый",
+    "example": "Young children are particularly vulnerable to infection.",
+    "exampleRu": "Маленькие дети особенно уязвимы перед инфекциями.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "accustomed",
+    "translation": "привыкший; привычный",
+    "example": "I'm not accustomed to such cold weather.",
+    "exampleRu": "Я не привык к такой холодной погоде.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "alliance",
+    "translation": "союз; альянс",
+    "example": "The two organisations formed an alliance.",
+    "exampleRu": "Две организации сформировали союз.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "apprentice",
+    "translation": "ученик; подмастерье",
+    "example": "The apprentice learned the trade from an experienced carpenter.",
+    "exampleRu": "Ученик осваивал ремесло у опытного плотника.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "blunt",
+    "translation": "прямолинейный; тупой",
+    "example": "He was blunt about the problems with the plan.",
+    "exampleRu": "Он прямо высказался о проблемах этого плана.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "cherish",
+    "translation": "дорожить; беречь",
+    "example": "I will always cherish these memories.",
+    "exampleRu": "Я всегда буду дорожить этими воспоминаниями.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "coexist",
+    "translation": "сосуществовать",
+    "example": "Different communities can coexist peacefully.",
+    "exampleRu": "Разные сообщества могут мирно сосуществовать.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "competent",
+    "translation": "компетентный; способный",
+    "example": "We need a competent person to lead the team.",
+    "exampleRu": "Нам нужен компетентный человек, который возглавит команду.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "decisive",
+    "translation": "решающий; решительный",
+    "example": "Her decisive action prevented further problems.",
+    "exampleRu": "Её решительные действия предотвратили дальнейшие проблемы.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "defect",
+    "translation": "дефект; недостаток",
+    "example": "The inspection revealed a defect in the engine.",
+    "exampleRu": "Проверка выявила дефект двигателя.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "desperate",
+    "translation": "отчаянный; безвыходный",
+    "example": "They made a desperate attempt to save the project.",
+    "exampleRu": "Они предприняли отчаянную попытку спасти проект.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "dominant",
+    "translation": "доминирующий; преобладающий",
+    "example": "English is the dominant language in the course.",
+    "exampleRu": "Английский — основной язык на этом курсе.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "dormant",
+    "translation": "спящий; неактивный",
+    "example": "The volcano has been dormant for centuries.",
+    "exampleRu": "Вулкан не проявлял активности на протяжении столетий.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "emission",
+    "translation": "выброс; излучение",
+    "example": "The new rules aim to reduce carbon emissions.",
+    "exampleRu": "Новые правила направлены на сокращение выбросов углекислого газа.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "fragile",
+    "translation": "хрупкий; непрочный",
+    "example": "Be careful because this glass is fragile.",
+    "exampleRu": "Осторожно, это стекло хрупкое.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "gradual",
+    "translation": "постепенный",
+    "example": "The country has seen a gradual economic recovery.",
+    "exampleRu": "В стране наблюдается постепенное восстановление экономики.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "guideline",
+    "translation": "руководство; рекомендация",
+    "example": "The document provides clear guidelines for teachers.",
+    "exampleRu": "В документе приведены чёткие рекомендации для учителей.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "immense",
+    "translation": "огромный; громадный",
+    "example": "The project required an immense amount of work.",
+    "exampleRu": "Проект потребовал огромного количества работы.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "incident",
+    "translation": "инцидент; происшествие",
+    "example": "The police are investigating the incident.",
+    "exampleRu": "Полиция расследует происшествие.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "inspect",
+    "translation": "осматривать; проверять",
+    "example": "Engineers will inspect the building tomorrow.",
+    "exampleRu": "Инженеры осмотрят здание завтра.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "interval",
+    "translation": "промежуток; интервал",
+    "example": "There was a short interval between the two lessons.",
+    "exampleRu": "Между двумя уроками был небольшой перерыв.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "isolate",
+    "translation": "изолировать; отделять",
+    "example": "The aim is to isolate the main cause of the problem.",
+    "exampleRu": "Цель — выявить и отделить главную причину проблемы.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "massive",
+    "translation": "огромный; масштабный",
+    "example": "The city is planning a massive transport project.",
+    "exampleRu": "Город планирует масштабный транспортный проект.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "mature",
+    "translation": "зрелый; взрослеть",
+    "example": "She gave a mature response to the criticism.",
+    "exampleRu": "Она зрело отреагировала на критику.",
+    "pos": "прил./гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "minimum",
+    "translation": "минимум; минимальный",
+    "example": "The minimum age for the course is sixteen.",
+    "exampleRu": "Минимальный возраст для участия в курсе — шестнадцать лет.",
+    "pos": "сущ./прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "omit",
+    "translation": "пропускать; опускать",
+    "example": "Do not omit your contact details from the form.",
+    "exampleRu": "Не пропускай свои контактные данные в анкете.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "optimistic",
+    "translation": "оптимистичный",
+    "example": "The team remains optimistic about the result.",
+    "exampleRu": "Команда сохраняет оптимизм относительно результата.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "portion",
+    "translation": "часть; порция",
+    "example": "A large portion of the budget goes to education.",
+    "exampleRu": "Большая часть бюджета направляется на образование.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "preserve",
+    "translation": "сохранять; беречь",
+    "example": "The law helps preserve historic buildings.",
+    "exampleRu": "Закон помогает сохранять исторические здания.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "reside",
+    "translation": "проживать; находиться",
+    "example": "Most employees reside near the city centre.",
+    "exampleRu": "Большинство сотрудников живут недалеко от центра города.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "routine",
+    "translation": "распорядок; привычный порядок",
+    "example": "A regular routine can make studying easier.",
+    "exampleRu": "Регулярный распорядок может облегчить учёбу.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "stable",
+    "translation": "стабильный; устойчивый",
+    "example": "The company needs a stable source of income.",
+    "exampleRu": "Компании нужен стабильный источник дохода.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B1",
+    "word": "tolerate",
+    "translation": "терпеть; допускать",
+    "example": "The school does not tolerate bullying.",
+    "exampleRu": "Школа не терпит травлю.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "absentee",
+    "translation": "отсутствующий; прогульщик",
+    "example": "The teacher contacted the parents of each absentee.",
+    "exampleRu": "Учитель связался с родителями каждого отсутствовавшего ученика.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "amplify",
+    "translation": "усиливать; увеличивать",
+    "example": "Social media can amplify the impact of a message.",
+    "exampleRu": "Социальные сети могут усилить воздействие сообщения.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "anecdote",
+    "translation": "анекдот; короткая история",
+    "example": "He began the lecture with a personal anecdote.",
+    "exampleRu": "Он начал лекцию с личной истории.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "bewilder",
+    "translation": "сбивать с толку; озадачивать",
+    "example": "The complicated instructions bewildered new users.",
+    "exampleRu": "Сложные инструкции озадачили новых пользователей.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "civic",
+    "translation": "гражданский; общественный",
+    "example": "The programme encourages civic participation.",
+    "exampleRu": "Программа поощряет участие граждан в общественной жизни.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "decay",
+    "translation": "разрушение; разлагаться",
+    "example": "The abandoned building has begun to decay.",
+    "exampleRu": "Заброшенное здание начало разрушаться.",
+    "pos": "сущ./гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "enterprise",
+    "translation": "предприятие; инициатива",
+    "example": "The region supports small business enterprises.",
+    "exampleRu": "Регион поддерживает малые предприятия.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "henceforth",
+    "translation": "отныне; впредь",
+    "example": "Henceforth, all requests must be submitted online.",
+    "exampleRu": "Отныне все заявки необходимо подавать онлайн.",
+    "pos": "нареч.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "ideology",
+    "translation": "идеология",
+    "example": "The movement developed a distinct political ideology.",
+    "exampleRu": "Движение выработало собственную политическую идеологию.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "negate",
+    "translation": "отрицать; сводить на нет",
+    "example": "One mistake does not negate all your progress.",
+    "exampleRu": "Одна ошибка не перечёркивает весь твой прогресс.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "parallel",
+    "translation": "параллельный; сходство",
+    "example": "The report draws a parallel between the two systems.",
+    "exampleRu": "В отчёте проводится параллель между двумя системами.",
+    "pos": "прил./сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "prosperous",
+    "translation": "процветающий; благополучный",
+    "example": "The port became a prosperous trading centre.",
+    "exampleRu": "Порт стал процветающим торговым центром.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "scheme",
+    "translation": "схема; программа; замысел",
+    "example": "The government introduced a new housing scheme.",
+    "exampleRu": "Правительство ввело новую жилищную программу.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "supplement",
+    "translation": "дополнение; дополнять",
+    "example": "The coursebook is supplemented by online exercises.",
+    "exampleRu": "Учебник дополняется онлайн-упражнениями.",
+    "pos": "сущ./гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "suppress",
+    "translation": "подавлять; сдерживать",
+    "example": "The report accused officials of trying to suppress the evidence.",
+    "exampleRu": "В отчёте чиновников обвинили в попытке скрыть доказательства.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "thesis",
+    "translation": "диссертация; тезис",
+    "example": "She is writing a thesis on urban development.",
+    "exampleRu": "Она пишет диссертацию о развитии городов.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "ultimate",
+    "translation": "конечный; окончательный; главный",
+    "example": "Our ultimate goal is to improve access to education.",
+    "exampleRu": "Наша конечная цель — улучшить доступ к образованию.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "variable",
+    "translation": "переменная; изменчивый",
+    "example": "Temperature is an important variable in the experiment.",
+    "exampleRu": "Температура — важная переменная в эксперименте.",
+    "pos": "сущ./прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "verify",
+    "translation": "проверять; подтверждать",
+    "example": "Please verify your email address before continuing.",
+    "exampleRu": "Перед продолжением подтверди свой адрес электронной почты.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  },
+  {
+    "level": "B2",
+    "word": "vital",
+    "translation": "жизненно важный; крайне необходимый",
+    "example": "Reliable information is vital for good decisions.",
+    "exampleRu": "Достоверная информация жизненно важна для принятия правильных решений.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch30 curated entry"
+  }
+]

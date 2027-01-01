@@ -22,3 +22,7 @@
 ## Acquisition note
 
 On 2027-01-01 the execution environment could not resolve external download hosts via the container runtime, and direct downloads of CEFR-J 1.6 and FreeDict English-Russian failed. No source dump was fabricated or represented as imported. These sources are registered for the next ingestion run when the files can be acquired and their archive-level licenses verified.
+
+## Batch28 editorial additions
+
+The 145 Batch28 active cards use the provenance value `WordUp editorial — Batch28 curated entry`. Their English examples and Russian translations were authored for this project; they are not bulk-copied from CEFR-J, OEWN, FreeDict or Wiktionary. CEFR levels for these additions are editorial estimates, not official source labels. No external dictionary dump was successfully acquired and license-checked during this batch, so no external database rows were promoted. Fifteen candidates with an existing active headword but another POS were held out because the current app stores learning state by headword.

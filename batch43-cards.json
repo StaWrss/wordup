@@ -1,0 +1,1586 @@
+[
+ {
+  "level": "B2",
+  "word": "acceptance",
+  "translation": "принятие",
+  "example": "Her acceptance was quick.",
+  "exampleRu": "Она быстро согласилась.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "accomplishment",
+  "translation": "достижение",
+  "example": "It is a real accomplishment.",
+  "exampleRu": "Это настоящее достижение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "adjustment",
+  "translation": "корректировка",
+  "example": "Make a small adjustment.",
+  "exampleRu": "Внесите небольшую правку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "adoption",
+  "translation": "усыновление; внедрение",
+  "example": "The adoption took a year.",
+  "exampleRu": "Усыновление заняло год.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "advancement",
+  "translation": "продвижение, прогресс",
+  "example": "Career advancement matters.",
+  "exampleRu": "Карьерный рост важен.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "affectionate",
+  "translation": "ласковый",
+  "example": "An affectionate child.",
+  "exampleRu": "Ласковый ребёнок.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "alcoholic",
+  "translation": "алкогольный",
+  "example": "No alcoholic drinks here.",
+  "exampleRu": "Здесь нет алкоголя.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "ambassador",
+  "translation": "посол",
+  "example": "She is an ambassador.",
+  "exampleRu": "Она посол.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "architectural",
+  "translation": "архитектурный",
+  "example": "An architectural style.",
+  "exampleRu": "Архитектурный стиль.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "argumentative",
+  "translation": "любящий спорить",
+  "example": "He is argumentative.",
+  "exampleRu": "Он любит спорить.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "artificially",
+  "translation": "искусственно",
+  "example": "Prices are artificially low.",
+  "exampleRu": "Цены искусственно занижены.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "artwork",
+  "translation": "произведение искусства",
+  "example": "I love this artwork.",
+  "exampleRu": "Мне нравится эта работа.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "attendance",
+  "translation": "посещаемость",
+  "example": "Attendance is low.",
+  "exampleRu": "Посещаемость низкая.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "automobile",
+  "translation": "автомобиль",
+  "example": "The automobile industry.",
+  "exampleRu": "Автомобильная отрасль.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "availability",
+  "translation": "наличие, доступность",
+  "example": "Check availability online.",
+  "exampleRu": "Проверьте наличие на сайте.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "backward",
+  "translation": "назад; отсталый",
+  "example": "Take a step backward.",
+  "exampleRu": "Сделай шаг назад.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "banking",
+  "translation": "банковское дело",
+  "example": "She works in banking.",
+  "exampleRu": "Она работает в банке.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "biological",
+  "translation": "биологический",
+  "example": "A biological process.",
+  "exampleRu": "Биологический процесс.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "blessing",
+  "translation": "благо, благословение",
+  "example": "The rain was a blessing.",
+  "exampleRu": "Дождь стал спасением.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "bound",
+  "translation": "обязанный; непременно",
+  "example": "It is bound to happen.",
+  "exampleRu": "Это неизбежно случится.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "bravery",
+  "translation": "храбрость",
+  "example": "He was praised for bravery.",
+  "exampleRu": "Его похвалили за храбрость.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "breathing",
+  "translation": "дыхание",
+  "example": "Deep breathing helps.",
+  "exampleRu": "Глубокое дыхание помогает.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "briefcase",
+  "translation": "портфель",
+  "example": "He opened his briefcase.",
+  "exampleRu": "Он открыл портфель.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "broadly",
+  "translation": "в общих чертах",
+  "example": "I broadly agree.",
+  "exampleRu": "В целом я согласен.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "budgeting",
+  "translation": "составление бюджета",
+  "example": "Budgeting saves money.",
+  "exampleRu": "Планирование бюджета экономит деньги.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "bullet",
+  "translation": "пуля",
+  "example": "The bullet missed him.",
+  "exampleRu": "Пуля пролетела мимо.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B1",
+  "word": "calmly",
+  "translation": "спокойно",
+  "example": "She spoke calmly.",
+  "exampleRu": "Она говорила спокойно.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "cancellation",
+  "translation": "отмена",
+  "example": "A flight cancellation.",
+  "exampleRu": "Отмена рейса.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "casual",
+  "translation": "повседневный, непринуждённый",
+  "example": "I wear casual clothes.",
+  "exampleRu": "Я ношу повседневную одежду.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "caution",
+  "translation": "осторожность",
+  "example": "Drive with caution.",
+  "exampleRu": "Ведите осторожно.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "childish",
+  "translation": "ребяческий",
+  "example": "Don't be childish.",
+  "exampleRu": "Не веди себя как ребёнок.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "citizenship",
+  "translation": "гражданство",
+  "example": "He applied for citizenship.",
+  "exampleRu": "Он подал на гражданство.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "civilization",
+  "translation": "цивилизация",
+  "example": "An ancient civilization.",
+  "exampleRu": "Древняя цивилизация.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "classification",
+  "translation": "классификация",
+  "example": "The classification of animals.",
+  "exampleRu": "Классификация животных.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "coincidence",
+  "translation": "совпадение",
+  "example": "What a coincidence!",
+  "exampleRu": "Какое совпадение!",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "collaboration",
+  "translation": "совместная работа",
+  "example": "A close collaboration.",
+  "exampleRu": "Тесное сотрудничество.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "collector",
+  "translation": "коллекционер",
+  "example": "He is an art collector.",
+  "exampleRu": "Он коллекционер искусства.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "commander",
+  "translation": "командир",
+  "example": "The commander gave an order.",
+  "exampleRu": "Командир отдал приказ.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "commercially",
+  "translation": "в коммерческом плане",
+  "example": "It is commercially successful.",
+  "exampleRu": "Это коммерчески успешно.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "composition",
+  "translation": "состав; сочинение",
+  "example": "The composition of the soil.",
+  "exampleRu": "Состав почвы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "correction",
+  "translation": "исправление",
+  "example": "Make one correction.",
+  "exampleRu": "Внесите одно исправление.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "correspondence",
+  "translation": "переписка",
+  "example": "I kept our correspondence.",
+  "exampleRu": "Я сохранил нашу переписку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "counselling",
+  "translation": "консультирование (психолога)",
+  "example": "He went to counselling.",
+  "exampleRu": "Он ходил к психологу.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "critically",
+  "translation": "критически",
+  "example": "Think critically.",
+  "exampleRu": "Мыслите критически.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "dedication",
+  "translation": "преданность делу",
+  "example": "I admire her dedication.",
+  "exampleRu": "Восхищаюсь её преданностью делу.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "defensive",
+  "translation": "оборонительный",
+  "example": "Don't get defensive.",
+  "exampleRu": "Не занимай оборону.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "dependence",
+  "translation": "зависимость",
+  "example": "Dependence on oil.",
+  "exampleRu": "Зависимость от нефти.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "developmental",
+  "translation": "связанный с развитием",
+  "example": "A developmental stage.",
+  "exampleRu": "Стадия развития.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "dishonesty",
+  "translation": "нечестность",
+  "example": "I hate dishonesty.",
+  "exampleRu": "Ненавижу нечестность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "disorder",
+  "translation": "расстройство; беспорядок",
+  "example": "A sleep disorder.",
+  "exampleRu": "Расстройство сна.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "disturbance",
+  "translation": "нарушение покоя",
+  "example": "Sorry for the disturbance.",
+  "exampleRu": "Извините за беспокойство.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "educator",
+  "translation": "педагог",
+  "example": "She is a gifted educator.",
+  "exampleRu": "Она талантливый педагог.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B1",
+  "word": "electrician",
+  "translation": "электрик",
+  "example": "Call an electrician.",
+  "exampleRu": "Вызовите электрика.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "embarrassment",
+  "translation": "смущение",
+  "example": "He blushed with embarrassment.",
+  "exampleRu": "Он покраснел от смущения.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "encouraging",
+  "translation": "обнадёживающий",
+  "example": "That is encouraging news.",
+  "exampleRu": "Это обнадёживающая новость.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "fascinating",
+  "translation": "увлекательный",
+  "example": "A fascinating story.",
+  "exampleRu": "Увлекательная история.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "friendliness",
+  "translation": "дружелюбие",
+  "example": "I liked their friendliness.",
+  "exampleRu": "Мне понравилось их дружелюбие.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "generosity",
+  "translation": "щедрость",
+  "example": "Thanks for your generosity.",
+  "exampleRu": "Спасибо за щедрость.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "A2",
+  "word": "geography",
+  "translation": "география",
+  "example": "I like geography.",
+  "exampleRu": "Я люблю географию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "governmental",
+  "translation": "правительственный",
+  "example": "A governmental agency.",
+  "exampleRu": "Правительственное агентство.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "historically",
+  "translation": "исторически",
+  "example": "Historically, this was rare.",
+  "exampleRu": "Исторически это было редкостью.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "industrial",
+  "translation": "промышленный",
+  "example": "An industrial city.",
+  "exampleRu": "Промышленный город.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "membership",
+  "translation": "членство",
+  "example": "A gym membership.",
+  "exampleRu": "Абонемент в спортзал.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "qualification",
+  "translation": "квалификация",
+  "example": "What qualifications do you have?",
+  "exampleRu": "Какая у вас квалификация?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "understanding",
+  "translation": "понимание",
+  "example": "Thanks for understanding.",
+  "exampleRu": "Спасибо за понимание.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "confess",
+  "translation": "признаваться",
+  "example": "I must confess something.",
+  "exampleRu": "Должен кое в чём признаться.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "affordable",
+  "translation": "доступный по цене",
+  "example": "Affordable housing.",
+  "exampleRu": "Доступное жильё.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "agricultural",
+  "translation": "сельскохозяйственный",
+  "example": "Agricultural land.",
+  "exampleRu": "Сельхозземли.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "cautious",
+  "translation": "осторожный",
+  "example": "Be cautious online.",
+  "exampleRu": "Будь осторожен в сети.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "circular",
+  "translation": "круглый, круговой",
+  "example": "A circular table.",
+  "exampleRu": "Круглый стол.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "clinical",
+  "translation": "клинический",
+  "example": "A clinical trial.",
+  "exampleRu": "Клиническое испытание.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "concrete",
+  "translation": "конкретный; бетон",
+  "example": "Give a concrete example.",
+  "exampleRu": "Приведите конкретный пример.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "constant",
+  "translation": "постоянный",
+  "example": "The constant noise annoys me.",
+  "exampleRu": "Постоянный шум раздражает.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "delicate",
+  "translation": "хрупкий, деликатный",
+  "example": "A delicate flower.",
+  "exampleRu": "Нежный цветок.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "excessive",
+  "translation": "чрезмерный",
+  "example": "Avoid excessive sugar.",
+  "exampleRu": "Избегайте избытка сахара.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "favourable",
+  "translation": "благоприятный",
+  "example": "Favourable conditions.",
+  "exampleRu": "Благоприятные условия.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "historic",
+  "translation": "исторический (важный)",
+  "example": "A historic moment.",
+  "exampleRu": "Исторический момент.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "identical",
+  "translation": "идентичный",
+  "example": "The twins look identical.",
+  "exampleRu": "Близнецы выглядят одинаково.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "neutral",
+  "translation": "нейтральный",
+  "example": "I remain neutral.",
+  "exampleRu": "Я сохраняю нейтралитет.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "occasional",
+  "translation": "случающийся изредка",
+  "example": "An occasional shower.",
+  "exampleRu": "Временами дождь.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "B2",
+  "word": "steady",
+  "translation": "устойчивый, равномерный",
+  "example": "A steady income.",
+  "exampleRu": "Стабильный доход.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "abandonment",
+  "translation": "оставление, отказ",
+  "example": "The abandonment of the plan.",
+  "exampleRu": "Отказ от плана.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "abnormality",
+  "translation": "отклонение от нормы",
+  "example": "The test found an abnormality.",
+  "exampleRu": "Анализ выявил отклонение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "absorption",
+  "translation": "поглощение",
+  "example": "The absorption of water.",
+  "exampleRu": "Впитывание воды.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "acceleration",
+  "translation": "ускорение",
+  "example": "Rapid acceleration.",
+  "exampleRu": "Быстрое ускорение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "accessibility",
+  "translation": "доступность",
+  "example": "Improve accessibility.",
+  "exampleRu": "Повышайте доступность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "accumulation",
+  "translation": "накопление",
+  "example": "The accumulation of dust.",
+  "exampleRu": "Накопление пыли.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "adaptability",
+  "translation": "приспособляемость",
+  "example": "Adaptability is useful.",
+  "exampleRu": "Гибкость полезна.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "adversity",
+  "translation": "невзгоды",
+  "example": "He overcame adversity.",
+  "exampleRu": "Он преодолел невзгоды.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "affiliation",
+  "translation": "принадлежность, связь",
+  "example": "A political affiliation.",
+  "exampleRu": "Партийная принадлежность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "aggregation",
+  "translation": "объединение, агрегация",
+  "example": "Data aggregation.",
+  "exampleRu": "Объединение данных.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "anatomy",
+  "translation": "анатомия",
+  "example": "We study anatomy.",
+  "exampleRu": "Мы изучаем анатомию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "anonymity",
+  "translation": "анонимность",
+  "example": "The witness wanted anonymity.",
+  "exampleRu": "Свидетель хотел анонимности.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "arbitration",
+  "translation": "арбитраж",
+  "example": "The case went to arbitration.",
+  "exampleRu": "Дело передали в арбитраж.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "assassination",
+  "translation": "убийство (политическое)",
+  "example": "An assassination attempt.",
+  "exampleRu": "Покушение на убийство.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "authenticity",
+  "translation": "подлинность",
+  "example": "Check its authenticity.",
+  "exampleRu": "Проверьте подлинность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "categorisation",
+  "translation": "категоризация",
+  "example": "The categorisation of data.",
+  "exampleRu": "Распределение данных по категориям.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "causation",
+  "translation": "причинность",
+  "example": "Correlation is not causation.",
+  "exampleRu": "Корреляция — не причинность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "coherence",
+  "translation": "связность",
+  "example": "The essay lacks coherence.",
+  "exampleRu": "Эссе недостаёт связности.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "commencement",
+  "translation": "начало (офиц.)",
+  "example": "The commencement of work.",
+  "exampleRu": "Начало работ.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "compensation",
+  "translation": "компенсация",
+  "example": "He received compensation.",
+  "exampleRu": "Он получил компенсацию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "complication",
+  "translation": "осложнение",
+  "example": "There were no complications.",
+  "exampleRu": "Осложнений не было.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "comprehension",
+  "translation": "понимание (текста)",
+  "example": "A reading comprehension test.",
+  "exampleRu": "Тест на понимание текста.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "concession",
+  "translation": "уступка",
+  "example": "They made a concession.",
+  "exampleRu": "Они пошли на уступку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "confidentiality",
+  "translation": "конфиденциальность",
+  "example": "We respect confidentiality.",
+  "exampleRu": "Мы соблюдаем конфиденциальность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "configuration",
+  "translation": "конфигурация",
+  "example": "Change the configuration.",
+  "exampleRu": "Измените настройки.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "confrontation",
+  "translation": "противостояние",
+  "example": "Avoid confrontation.",
+  "exampleRu": "Избегайте конфликта.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "consistency",
+  "translation": "последовательность",
+  "example": "Consistency brings results.",
+  "exampleRu": "Постоянство даёт результат.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "consolidation",
+  "translation": "укрепление, объединение",
+  "example": "The consolidation of banks.",
+  "exampleRu": "Объединение банков.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "constitution",
+  "translation": "конституция",
+  "example": "The constitution protects rights.",
+  "exampleRu": "Конституция защищает права.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "consultation",
+  "translation": "консультация",
+  "example": "Book a consultation.",
+  "exampleRu": "Запишитесь на консультацию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "contemplation",
+  "translation": "размышление, созерцание",
+  "example": "He sat in quiet contemplation.",
+  "exampleRu": "Он сидел в раздумьях.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "convergence",
+  "translation": "сближение",
+  "example": "A convergence of ideas.",
+  "exampleRu": "Сближение идей.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "coordination",
+  "translation": "координация",
+  "example": "Dancing improves coordination.",
+  "exampleRu": "Танцы улучшают координацию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "correlation",
+  "translation": "взаимосвязь",
+  "example": "There is a clear correlation.",
+  "exampleRu": "Есть явная взаимосвязь.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "declaration",
+  "translation": "декларация, заявление",
+  "example": "A customs declaration.",
+  "exampleRu": "Таможенная декларация.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "deduction",
+  "translation": "вычет; вывод",
+  "example": "A tax deduction.",
+  "exampleRu": "Налоговый вычет.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "delegation",
+  "translation": "делегация; делегирование",
+  "example": "A delegation arrived.",
+  "exampleRu": "Прибыла делегация.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "deliberation",
+  "translation": "обдумывание, обсуждение",
+  "example": "After much deliberation, I agreed.",
+  "exampleRu": "После долгих раздумий я согласился.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "deprivation",
+  "translation": "лишение, нужда",
+  "example": "Sleep deprivation is harmful.",
+  "exampleRu": "Недосыпание вредно.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "derivation",
+  "translation": "происхождение, выведение",
+  "example": "The derivation of a word.",
+  "exampleRu": "Происхождение слова.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "designation",
+  "translation": "обозначение; назначение",
+  "example": "An official designation.",
+  "exampleRu": "Официальное обозначение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "deterioration",
+  "translation": "ухудшение",
+  "example": "A deterioration in health.",
+  "exampleRu": "Ухудшение здоровья.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "displacement",
+  "translation": "перемещение, вытеснение",
+  "example": "The displacement of families.",
+  "exampleRu": "Переселение семей.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "disposal",
+  "translation": "утилизация",
+  "example": "Waste disposal is costly.",
+  "exampleRu": "Утилизация отходов дорога.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "distortion",
+  "translation": "искажение",
+  "example": "A distortion of the facts.",
+  "exampleRu": "Искажение фактов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "dominance",
+  "translation": "господство",
+  "example": "Market dominance.",
+  "exampleRu": "Господство на рынке.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "elaboration",
+  "translation": "подробная разработка",
+  "example": "The idea needs elaboration.",
+  "exampleRu": "Идею нужно доработать.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "emergence",
+  "translation": "появление",
+  "example": "The emergence of new jobs.",
+  "exampleRu": "Появление новых профессий.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "empowerment",
+  "translation": "расширение возможностей",
+  "example": "The empowerment of women.",
+  "exampleRu": "Расширение прав женщин.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "enforcement",
+  "translation": "обеспечение соблюдения",
+  "example": "Law enforcement agencies.",
+  "exampleRu": "Правоохранительные органы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "enhancement",
+  "translation": "улучшение",
+  "example": "A software enhancement.",
+  "exampleRu": "Улучшение программы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "enlightenment",
+  "translation": "просвещение",
+  "example": "The Age of Enlightenment.",
+  "exampleRu": "Эпоха Просвещения.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "entrepreneurship",
+  "translation": "предпринимательство",
+  "example": "We teach entrepreneurship.",
+  "exampleRu": "Мы учим предпринимательству.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "equilibrium",
+  "translation": "равновесие",
+  "example": "The market found equilibrium.",
+  "exampleRu": "Рынок пришёл в равновесие.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "estimation",
+  "translation": "оценка, подсчёт",
+  "example": "In my estimation, it works.",
+  "exampleRu": "По моей оценке, это работает.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "exaggeration",
+  "translation": "преувеличение",
+  "example": "That is no exaggeration.",
+  "exampleRu": "Это не преувеличение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "exploitation",
+  "translation": "эксплуатация",
+  "example": "The exploitation of workers.",
+  "exampleRu": "Эксплуатация рабочих.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "feasibility",
+  "translation": "осуществимость",
+  "example": "Study the feasibility.",
+  "exampleRu": "Изучите осуществимость.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "formulation",
+  "translation": "формулировка",
+  "example": "A careful formulation.",
+  "exampleRu": "Аккуратная формулировка.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "fragmentation",
+  "translation": "раздробленность",
+  "example": "Political fragmentation.",
+  "exampleRu": "Политическая раздробленность.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "functionality",
+  "translation": "функциональность",
+  "example": "The app has new functionality.",
+  "exampleRu": "В приложении новые функции.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "identification",
+  "translation": "опознание; удостоверение",
+  "example": "Show some identification.",
+  "exampleRu": "Покажите удостоверение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "inclusion",
+  "translation": "включение",
+  "example": "The inclusion of new words.",
+  "exampleRu": "Включение новых слов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "indifference",
+  "translation": "безразличие",
+  "example": "His indifference hurt me.",
+  "exampleRu": "Его безразличие меня ранило.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "indignation",
+  "translation": "возмущение",
+  "example": "She spoke with indignation.",
+  "exampleRu": "Она говорила с возмущением.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "inequality",
+  "translation": "неравенство",
+  "example": "Income inequality is growing.",
+  "exampleRu": "Неравенство доходов растёт.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "inheritance",
+  "translation": "наследство",
+  "example": "She received an inheritance.",
+  "exampleRu": "Она получила наследство.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "integration",
+  "translation": "интеграция",
+  "example": "European integration.",
+  "exampleRu": "Европейская интеграция.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "interference",
+  "translation": "вмешательство; помехи",
+  "example": "I hate outside interference.",
+  "exampleRu": "Не терплю вмешательства извне.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "intervention",
+  "translation": "вмешательство (для помощи)",
+  "example": "Medical intervention helped.",
+  "exampleRu": "Помогло вмешательство врачей.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "manipulation",
+  "translation": "манипуляция",
+  "example": "This is pure manipulation.",
+  "exampleRu": "Это чистая манипуляция.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "marginalisation",
+  "translation": "маргинализация, вытеснение",
+  "example": "The marginalisation of the poor.",
+  "exampleRu": "Вытеснение бедных на обочину.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "mobilisation",
+  "translation": "мобилизация",
+  "example": "The mobilisation of resources.",
+  "exampleRu": "Мобилизация ресурсов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "modification",
+  "translation": "изменение, доработка",
+  "example": "A minor modification.",
+  "exampleRu": "Небольшая доработка.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "optimisation",
+  "translation": "оптимизация",
+  "example": "Website optimisation.",
+  "exampleRu": "Оптимизация сайта.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "parliamentary",
+  "translation": "парламентский",
+  "example": "Parliamentary elections.",
+  "exampleRu": "Парламентские выборы.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "perception",
+  "translation": "восприятие",
+  "example": "It changes our perception.",
+  "exampleRu": "Это меняет наше восприятие.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "persistence",
+  "translation": "настойчивость",
+  "example": "Persistence pays off.",
+  "exampleRu": "Настойчивость окупается.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "prevalence",
+  "translation": "распространённость",
+  "example": "The prevalence of the disease.",
+  "exampleRu": "Распространённость болезни.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "prohibition",
+  "translation": "запрет",
+  "example": "A prohibition on smoking.",
+  "exampleRu": "Запрет на курение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "projection",
+  "translation": "прогноз; проекция",
+  "example": "Sales projections look good.",
+  "exampleRu": "Прогнозы продаж хорошие.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "proposition",
+  "translation": "предложение; утверждение",
+  "example": "An interesting proposition.",
+  "exampleRu": "Интересное предложение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "reconciliation",
+  "translation": "примирение",
+  "example": "They hope for reconciliation.",
+  "exampleRu": "Они надеются на примирение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "reconstruction",
+  "translation": "реконструкция",
+  "example": "The reconstruction took years.",
+  "exampleRu": "Реконструкция заняла годы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "redistribution",
+  "translation": "перераспределение",
+  "example": "The redistribution of wealth.",
+  "exampleRu": "Перераспределение богатства.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "reinforcement",
+  "translation": "укрепление; подкрепление",
+  "example": "Positive reinforcement works.",
+  "exampleRu": "Положительное подкрепление работает.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "reproduction",
+  "translation": "размножение; копия",
+  "example": "This is a cheap reproduction.",
+  "exampleRu": "Это дешёвая копия.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "retention",
+  "translation": "удержание, сохранение",
+  "example": "Staff retention is a problem.",
+  "exampleRu": "Удержать персонал сложно.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "scepticism",
+  "translation": "скептицизм",
+  "example": "The news met with scepticism.",
+  "exampleRu": "Новость встретили скептически.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "speculation",
+  "translation": "домыслы; спекуляция",
+  "example": "That is just speculation.",
+  "exampleRu": "Это лишь домыслы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "transmission",
+  "translation": "передача",
+  "example": "The transmission of disease.",
+  "exampleRu": "Передача болезни.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "underestimation",
+  "translation": "недооценка",
+  "example": "An underestimation of the risk.",
+  "exampleRu": "Недооценка риска.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "unification",
+  "translation": "объединение",
+  "example": "The unification of Germany.",
+  "exampleRu": "Объединение Германии.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C2",
+  "word": "utilisation",
+  "translation": "использование",
+  "example": "The utilisation of resources.",
+  "exampleRu": "Использование ресурсов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ },
+ {
+  "level": "C1",
+  "word": "vulnerability",
+  "translation": "уязвимость",
+  "example": "They found a vulnerability.",
+  "exampleRu": "Они нашли уязвимость.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch43 user list"
+ }
+]

@@ -1,0 +1,1460 @@
+[
+ {
+  "level": "A2",
+  "word": "barbecue",
+  "translation": "барбекю",
+  "example": "We had a barbecue.",
+  "exampleRu": "Мы устроили барбекю.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "baseball",
+  "translation": "бейсбол",
+  "example": "He plays baseball.",
+  "exampleRu": "Он играет в бейсбол.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "basketball",
+  "translation": "баскетбол",
+  "example": "I like basketball.",
+  "exampleRu": "Я люблю баскетбол.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "bent",
+  "translation": "согнутый",
+  "example": "The nail is bent.",
+  "exampleRu": "Гвоздь погнут.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "blonde",
+  "translation": "светловолосый",
+  "example": "She has blonde hair.",
+  "exampleRu": "У неё светлые волосы.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "blow",
+  "translation": "дуть",
+  "example": "Blow out the candles.",
+  "exampleRu": "Задуй свечи.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "burn",
+  "translation": "гореть, жечь",
+  "example": "Dry wood burns well.",
+  "exampleRu": "Сухие дрова хорошо горят.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "button",
+  "translation": "кнопка; пуговица",
+  "example": "Press the red button.",
+  "exampleRu": "Нажми красную кнопку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "calm",
+  "translation": "спокойный",
+  "example": "Please stay calm.",
+  "exampleRu": "Сохраняйте спокойствие.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "chew",
+  "translation": "жевать",
+  "example": "Chew your food well.",
+  "exampleRu": "Хорошо жуй еду.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "clerk",
+  "translation": "клерк, служащий",
+  "example": "Ask the clerk.",
+  "exampleRu": "Спросите служащего.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "closet",
+  "translation": "шкаф, кладовка",
+  "example": "Hang it in the closet.",
+  "exampleRu": "Повесь это в шкаф.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "couple",
+  "translation": "пара",
+  "example": "A young couple lives here.",
+  "exampleRu": "Здесь живёт молодая пара.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "crazy",
+  "translation": "сумасшедший",
+  "example": "That is a crazy idea.",
+  "exampleRu": "Это безумная идея.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "daily",
+  "translation": "ежедневный",
+  "example": "It is my daily routine.",
+  "exampleRu": "Это мой обычный день.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "eager",
+  "translation": "жаждущий, горящий желанием",
+  "example": "He is eager to help.",
+  "exampleRu": "Он рвётся помочь.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "earth",
+  "translation": "земля; Земля",
+  "example": "The earth goes round the sun.",
+  "exampleRu": "Земля вращается вокруг Солнца.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "electric",
+  "translation": "электрический",
+  "example": "He has an electric guitar.",
+  "exampleRu": "У него электрогитара.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "engineer",
+  "translation": "инженер",
+  "example": "My father is an engineer.",
+  "exampleRu": "Мой отец инженер.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "enter",
+  "translation": "входить",
+  "example": "Knock before you enter.",
+  "exampleRu": "Постучи, прежде чем войти.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "fair",
+  "translation": "справедливый",
+  "example": "That is not fair.",
+  "exampleRu": "Это несправедливо.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "fancy",
+  "translation": "изысканный, шикарный",
+  "example": "It is a fancy restaurant.",
+  "exampleRu": "Это шикарный ресторан.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "fault",
+  "translation": "вина; неисправность",
+  "example": "It is my fault.",
+  "exampleRu": "Это моя вина.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "favour",
+  "translation": "одолжение",
+  "example": "Can you do me a favour?",
+  "exampleRu": "Сделаешь мне одолжение?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "feed",
+  "translation": "кормить",
+  "example": "Feed the cat, please.",
+  "exampleRu": "Покорми кошку, пожалуйста.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "fry",
+  "translation": "жарить",
+  "example": "Fry the eggs in butter.",
+  "exampleRu": "Пожарь яйца на масле.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "gas",
+  "translation": "газ",
+  "example": "The stove uses gas.",
+  "exampleRu": "Плита работает на газе.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "gentle",
+  "translation": "нежный, мягкий",
+  "example": "Be gentle with the baby.",
+  "exampleRu": "Будь осторожен с малышом.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "glad",
+  "translation": "рад",
+  "example": "I am glad to see you.",
+  "exampleRu": "Рад тебя видеть.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "gold",
+  "translation": "золото",
+  "example": "The ring is made of gold.",
+  "exampleRu": "Кольцо сделано из золота.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "golden",
+  "translation": "золотой, золотистый",
+  "example": "She has golden hair.",
+  "exampleRu": "У неё золотистые волосы.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "greet",
+  "translation": "приветствовать",
+  "example": "He greeted us warmly.",
+  "exampleRu": "Он тепло нас поприветствовал.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "grill",
+  "translation": "гриль; жарить на гриле",
+  "example": "Let's grill some fish.",
+  "exampleRu": "Давай пожарим рыбу на гриле.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "grocery",
+  "translation": "бакалея (продуктовый)",
+  "example": "I went to the grocery store.",
+  "exampleRu": "Я сходил в продуктовый магазин.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "hang",
+  "translation": "вешать; висеть",
+  "example": "Hang your coat here.",
+  "exampleRu": "Повесь пальто сюда.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "happiness",
+  "translation": "счастье",
+  "example": "Money is not happiness.",
+  "exampleRu": "Счастье не в деньгах.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "headline",
+  "translation": "заголовок",
+  "example": "I only read the headlines.",
+  "exampleRu": "Я читаю только заголовки.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "hero",
+  "translation": "герой",
+  "example": "He is my hero.",
+  "exampleRu": "Он мой герой.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "horror",
+  "translation": "ужас",
+  "example": "I like horror films.",
+  "exampleRu": "Я люблю фильмы ужасов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "hug",
+  "translation": "обнимать; объятие",
+  "example": "Give me a hug.",
+  "exampleRu": "Обними меня.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "hurt",
+  "translation": "болеть; причинять боль",
+  "example": "My leg hurts.",
+  "exampleRu": "У меня болит нога.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "indoor",
+  "translation": "внутри помещения",
+  "example": "The hotel has an indoor pool.",
+  "exampleRu": "В отеле крытый бассейн.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "insect",
+  "translation": "насекомое",
+  "example": "An insect bit me.",
+  "exampleRu": "Меня укусило насекомое.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "invent",
+  "translation": "изобретать",
+  "example": "Who invented the radio?",
+  "exampleRu": "Кто изобрёл радио?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "iron",
+  "translation": "железо; утюг; гладить",
+  "example": "I need to iron my shirt.",
+  "exampleRu": "Мне нужно погладить рубашку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "jam",
+  "translation": "варенье; пробка",
+  "example": "We were in a traffic jam.",
+  "exampleRu": "Мы стояли в пробке.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "joke",
+  "translation": "шутка; шутить",
+  "example": "He told a funny joke.",
+  "exampleRu": "Он рассказал смешную шутку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "junior",
+  "translation": "младший",
+  "example": "She is a junior doctor.",
+  "exampleRu": "Она начинающий врач.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "kindness",
+  "translation": "доброта",
+  "example": "Thank you for your kindness.",
+  "exampleRu": "Спасибо за вашу доброту.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "king",
+  "translation": "король",
+  "example": "The king lived in a castle.",
+  "exampleRu": "Король жил в замке.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "kingdom",
+  "translation": "королевство",
+  "example": "He ruled a small kingdom.",
+  "exampleRu": "Он правил маленьким королевством.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "kiss",
+  "translation": "целовать; поцелуй",
+  "example": "Kiss me goodbye.",
+  "exampleRu": "Поцелуй меня на прощание.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "knock",
+  "translation": "стучать",
+  "example": "Someone knocked at the door.",
+  "exampleRu": "Кто-то постучал в дверь.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "label",
+  "translation": "этикетка, ярлык",
+  "example": "Read the label first.",
+  "exampleRu": "Сначала прочтите этикетку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "land",
+  "translation": "земля; приземляться",
+  "example": "The plane will land soon.",
+  "exampleRu": "Самолёт скоро приземлится.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "latest",
+  "translation": "последний, новейший",
+  "example": "Have you heard the latest news?",
+  "exampleRu": "Слышал последние новости?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "lazy",
+  "translation": "ленивый",
+  "example": "My cat is very lazy.",
+  "exampleRu": "Мой кот очень ленивый.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "leather",
+  "translation": "кожа (материал)",
+  "example": "I bought a leather bag.",
+  "exampleRu": "Я купил кожаную сумку.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "lifetime",
+  "translation": "вся жизнь",
+  "example": "It is the chance of a lifetime.",
+  "exampleRu": "Это шанс всей жизни.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "lip",
+  "translation": "губа",
+  "example": "She bit her lip.",
+  "exampleRu": "Она прикусила губу.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "lock",
+  "translation": "замок; запирать",
+  "example": "Lock the door at night.",
+  "exampleRu": "Запирай дверь на ночь.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "lonely",
+  "translation": "одинокий",
+  "example": "He feels lonely.",
+  "exampleRu": "Ему одиноко.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "mad",
+  "translation": "злой; безумный",
+  "example": "Are you mad at me?",
+  "exampleRu": "Ты на меня злишься?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "mail",
+  "translation": "почта",
+  "example": "Check your mail.",
+  "exampleRu": "Проверь почту.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "male",
+  "translation": "мужской; самец",
+  "example": "Is the puppy male or female?",
+  "exampleRu": "Щенок мальчик или девочка?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "mathematics",
+  "translation": "математика",
+  "example": "She teaches mathematics.",
+  "exampleRu": "Она преподаёт математику.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "metal",
+  "translation": "металл",
+  "example": "The box is made of metal.",
+  "exampleRu": "Коробка сделана из металла.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "microwave",
+  "translation": "микроволновка",
+  "example": "Heat it in the microwave.",
+  "exampleRu": "Разогрей это в микроволновке.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "mild",
+  "translation": "мягкий, умеренный",
+  "example": "We had a mild winter.",
+  "exampleRu": "Зима была мягкой.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "mobile",
+  "translation": "мобильный",
+  "example": "What is your mobile number?",
+  "exampleRu": "Какой у тебя номер мобильного?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "motor",
+  "translation": "мотор",
+  "example": "The boat has a motor.",
+  "exampleRu": "У лодки есть мотор.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "motorcycle",
+  "translation": "мотоцикл",
+  "example": "He rides a motorcycle.",
+  "exampleRu": "Он ездит на мотоцикле.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "neat",
+  "translation": "аккуратный",
+  "example": "Keep your desk neat.",
+  "exampleRu": "Держи стол в порядке.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "newly",
+  "translation": "недавно, только что",
+  "example": "They are newly married.",
+  "exampleRu": "Они недавно поженились.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "package",
+  "translation": "посылка, упаковка",
+  "example": "A package arrived today.",
+  "exampleRu": "Сегодня пришла посылка.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "pain",
+  "translation": "боль",
+  "example": "I have a pain in my back.",
+  "exampleRu": "У меня боль в спине.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "painful",
+  "translation": "болезненный",
+  "example": "The injury is painful.",
+  "exampleRu": "Травма болезненная.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "pale",
+  "translation": "бледный",
+  "example": "You look pale.",
+  "exampleRu": "Ты выглядишь бледным.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "pancake",
+  "translation": "блин",
+  "example": "I made pancakes.",
+  "exampleRu": "Я напёк блинов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "parking",
+  "translation": "парковка",
+  "example": "There is no parking here.",
+  "exampleRu": "Здесь нельзя парковаться.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "peace",
+  "translation": "мир, покой",
+  "example": "We all want peace.",
+  "exampleRu": "Мы все хотим мира.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "photographer",
+  "translation": "фотограф",
+  "example": "The photographer took our picture.",
+  "exampleRu": "Фотограф нас сфотографировал.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "pilot",
+  "translation": "пилот",
+  "example": "My uncle is a pilot.",
+  "exampleRu": "Мой дядя пилот.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "planet",
+  "translation": "планета",
+  "example": "Mars is a red planet.",
+  "exampleRu": "Марс — красная планета.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "plastic",
+  "translation": "пластик",
+  "example": "Do not burn plastic.",
+  "exampleRu": "Не жгите пластик.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "poem",
+  "translation": "стихотворение",
+  "example": "She wrote a poem.",
+  "exampleRu": "Она написала стихотворение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "poetry",
+  "translation": "поэзия",
+  "example": "Do you read poetry?",
+  "exampleRu": "Ты читаешь стихи?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "poison",
+  "translation": "яд",
+  "example": "Some mushrooms contain poison.",
+  "exampleRu": "Некоторые грибы содержат яд.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "C1",
+  "word": "possess",
+  "translation": "обладать",
+  "example": "He possesses great skill.",
+  "exampleRu": "Он обладает большим мастерством.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "priest",
+  "translation": "священник",
+  "example": "The priest opened the church.",
+  "exampleRu": "Священник открыл церковь.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "prison",
+  "translation": "тюрьма",
+  "example": "The museum was once a prison.",
+  "exampleRu": "Музей когда-то был тюрьмой.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "pronounce",
+  "translation": "произносить",
+  "example": "How do you pronounce this?",
+  "exampleRu": "Как это произносится?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "pronunciation",
+  "translation": "произношение",
+  "example": "Your pronunciation is good.",
+  "exampleRu": "У тебя хорошее произношение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "proud",
+  "translation": "гордый",
+  "example": "I am proud of you.",
+  "exampleRu": "Я горжусь тобой.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "pull",
+  "translation": "тянуть",
+  "example": "Pull the door, don't push.",
+  "exampleRu": "Тяни дверь, а не толкай.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "push",
+  "translation": "толкать",
+  "example": "Push the button.",
+  "exampleRu": "Нажми на кнопку.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "race",
+  "translation": "гонка, забег; раса",
+  "example": "She won the race.",
+  "exampleRu": "Она выиграла забег.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "recycle",
+  "translation": "перерабатывать",
+  "example": "We recycle paper.",
+  "exampleRu": "Мы сдаём бумагу в переработку.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "rest",
+  "translation": "отдых; отдыхать",
+  "example": "You need some rest.",
+  "exampleRu": "Тебе нужно отдохнуть.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "ring",
+  "translation": "кольцо; звонить",
+  "example": "She wears a gold ring.",
+  "exampleRu": "Она носит золотое кольцо.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "rob",
+  "translation": "грабить",
+  "example": "They tried to rob the bank.",
+  "exampleRu": "Они пытались ограбить банк.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "rock",
+  "translation": "скала, камень; рок",
+  "example": "We sat on a rock.",
+  "exampleRu": "Мы сидели на камне.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "romantic",
+  "translation": "романтичный",
+  "example": "It was a romantic dinner.",
+  "exampleRu": "Это был романтический ужин.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "rough",
+  "translation": "грубый, неровный",
+  "example": "The road is rough.",
+  "exampleRu": "Дорога неровная.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "rubber",
+  "translation": "резина",
+  "example": "The boots are made of rubber.",
+  "exampleRu": "Сапоги сделаны из резины.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "sail",
+  "translation": "плавать под парусом",
+  "example": "We want to sail around the island.",
+  "exampleRu": "Мы хотим обойти остров под парусом.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "scenery",
+  "translation": "пейзаж",
+  "example": "The scenery is beautiful.",
+  "exampleRu": "Пейзаж прекрасен.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "secret",
+  "translation": "секрет",
+  "example": "Can you keep a secret?",
+  "exampleRu": "Умеешь хранить секреты?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "secretary",
+  "translation": "секретарь",
+  "example": "The secretary answered the phone.",
+  "exampleRu": "Секретарь ответила на звонок.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "sew",
+  "translation": "шить",
+  "example": "Can you sew on a button?",
+  "exampleRu": "Можешь пришить пуговицу?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "shade",
+  "translation": "тень (от солнца)",
+  "example": "Let's sit in the shade.",
+  "exampleRu": "Давай сядем в тени.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "shadow",
+  "translation": "тень (силуэт)",
+  "example": "The dog chased its shadow.",
+  "exampleRu": "Собака гонялась за своей тенью.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "shake",
+  "translation": "трясти",
+  "example": "Shake the bottle first.",
+  "exampleRu": "Сначала встряхни бутылку.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "sharp",
+  "translation": "острый",
+  "example": "This knife is sharp.",
+  "exampleRu": "Этот нож острый.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "shell",
+  "translation": "раковина, скорлупа",
+  "example": "We found shells on the beach.",
+  "exampleRu": "Мы нашли ракушки на пляже.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "shine",
+  "translation": "светить, блестеть",
+  "example": "The sun is shining.",
+  "exampleRu": "Светит солнце.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "shiny",
+  "translation": "блестящий",
+  "example": "He has shiny new shoes.",
+  "exampleRu": "У него блестящие новые туфли.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "shoot",
+  "translation": "стрелять; снимать",
+  "example": "They will shoot a film here.",
+  "exampleRu": "Здесь будут снимать фильм.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "shore",
+  "translation": "берег",
+  "example": "We walked along the shore.",
+  "exampleRu": "Мы шли вдоль берега.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "shout",
+  "translation": "кричать",
+  "example": "Don't shout at me.",
+  "exampleRu": "Не кричи на меня.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "silent",
+  "translation": "тихий, молчаливый",
+  "example": "The class was silent.",
+  "exampleRu": "Класс молчал.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "silence",
+  "translation": "тишина",
+  "example": "He broke the silence.",
+  "exampleRu": "Он нарушил тишину.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "skin",
+  "translation": "кожа (тела)",
+  "example": "The sun can damage your skin.",
+  "exampleRu": "Солнце может повредить кожу.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "slim",
+  "translation": "стройный",
+  "example": "She is tall and slim.",
+  "exampleRu": "Она высокая и стройная.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "slip",
+  "translation": "поскользнуться",
+  "example": "Don't slip on the ice.",
+  "exampleRu": "Не поскользнись на льду.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "smart",
+  "translation": "умный; нарядный",
+  "example": "She is a smart girl.",
+  "exampleRu": "Она умная девочка.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "smell",
+  "translation": "запах; пахнуть",
+  "example": "The flowers smell nice.",
+  "exampleRu": "Цветы приятно пахнут.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "smooth",
+  "translation": "гладкий",
+  "example": "The table is smooth.",
+  "exampleRu": "Стол гладкий.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "snack",
+  "translation": "перекус",
+  "example": "I had a quick snack.",
+  "exampleRu": "Я быстро перекусил.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "snake",
+  "translation": "змея",
+  "example": "I saw a snake.",
+  "exampleRu": "Я видел змею.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "soil",
+  "translation": "почва",
+  "example": "The soil here is rich.",
+  "exampleRu": "Почва здесь плодородная.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "soldier",
+  "translation": "солдат",
+  "example": "The soldier returned home.",
+  "exampleRu": "Солдат вернулся домой.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "southern",
+  "translation": "южный",
+  "example": "They live in southern Italy.",
+  "exampleRu": "Они живут на юге Италии.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "speed",
+  "translation": "скорость",
+  "example": "The car picked up speed.",
+  "exampleRu": "Машина набрала скорость.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "spider",
+  "translation": "паук",
+  "example": "There is a spider on the wall.",
+  "exampleRu": "На стене паук.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "spicy",
+  "translation": "острый (о еде)",
+  "example": "I love spicy food.",
+  "exampleRu": "Я люблю острую еду.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "spirit",
+  "translation": "дух; настрой",
+  "example": "The team showed great spirit.",
+  "exampleRu": "Команда проявила боевой дух.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "steal",
+  "translation": "красть",
+  "example": "Someone tried to steal my bike.",
+  "exampleRu": "Кто-то пытался украсть мой велосипед.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "steel",
+  "translation": "сталь",
+  "example": "The bridge is made of steel.",
+  "exampleRu": "Мост сделан из стали.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "step",
+  "translation": "шаг; ступенька",
+  "example": "Take one step forward.",
+  "exampleRu": "Сделай шаг вперёд.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "sticky",
+  "translation": "липкий",
+  "example": "My hands are sticky.",
+  "exampleRu": "У меня липкие руки.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "strict",
+  "translation": "строгий",
+  "example": "Our teacher is strict.",
+  "exampleRu": "Наш учитель строгий.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "string",
+  "translation": "верёвка, струна",
+  "example": "Tie it with string.",
+  "exampleRu": "Перевяжи это верёвкой.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "surprising",
+  "translation": "удивительный",
+  "example": "That is surprising news.",
+  "exampleRu": "Это удивительная новость.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "talented",
+  "translation": "талантливый",
+  "example": "He is a talented singer.",
+  "exampleRu": "Он талантливый певец.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "taste",
+  "translation": "вкус; пробовать",
+  "example": "Taste the soup.",
+  "exampleRu": "Попробуй суп.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "theatre",
+  "translation": "театр",
+  "example": "We went to the theatre.",
+  "exampleRu": "Мы ходили в театр.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "tip",
+  "translation": "совет; чаевые",
+  "example": "Leave a tip for the waiter.",
+  "exampleRu": "Оставь чаевые официанту.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "touch",
+  "translation": "трогать",
+  "example": "Don't touch the paint.",
+  "exampleRu": "Не трогай краску.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "tower",
+  "translation": "башня",
+  "example": "We climbed the tower.",
+  "exampleRu": "Мы поднялись на башню.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "trick",
+  "translation": "фокус; уловка",
+  "example": "He showed us a card trick.",
+  "exampleRu": "Он показал нам карточный фокус.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "ugly",
+  "translation": "некрасивый",
+  "example": "That is an ugly building.",
+  "exampleRu": "Это некрасивое здание.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "underground",
+  "translation": "метро; подземный",
+  "example": "I go by underground.",
+  "exampleRu": "Я езжу на метро.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "united",
+  "translation": "объединённый",
+  "example": "The team is united.",
+  "exampleRu": "Команда сплочённая.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "voice",
+  "translation": "голос",
+  "example": "She has a soft voice.",
+  "exampleRu": "У неё мягкий голос.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "volume",
+  "translation": "громкость; объём",
+  "example": "Turn down the volume.",
+  "exampleRu": "Убавь громкость.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A1",
+  "word": "website",
+  "translation": "сайт",
+  "example": "Visit our website.",
+  "exampleRu": "Посетите наш сайт.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "whisper",
+  "translation": "шептать",
+  "example": "They whispered in the library.",
+  "exampleRu": "Они шептались в библиотеке.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "wild",
+  "translation": "дикий",
+  "example": "These are wild animals.",
+  "exampleRu": "Это дикие животные.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B2",
+  "word": "wise",
+  "translation": "мудрый",
+  "example": "That was a wise choice.",
+  "exampleRu": "Это был мудрый выбор.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "A2",
+  "word": "wood",
+  "translation": "дерево (материал)",
+  "example": "The chair is made of wood.",
+  "exampleRu": "Стул сделан из дерева.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ },
+ {
+  "level": "B1",
+  "word": "wool",
+  "translation": "шерсть",
+  "example": "The sweater is made of wool.",
+  "exampleRu": "Свитер из шерсти.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch42 user list"
+ }
+]

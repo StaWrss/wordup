@@ -1,0 +1,920 @@
+[
+ {
+  "level": "A2",
+  "word": "act",
+  "translation": "действовать; поступок",
+  "example": "We must act now.",
+  "exampleRu": "Мы должны действовать сейчас.",
+  "pos": "гл./сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A1",
+  "word": "add",
+  "translation": "добавлять",
+  "example": "Add some salt to the soup.",
+  "exampleRu": "Добавь в суп немного соли.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "actual",
+  "translation": "фактический, действительный",
+  "example": "The actual cost was much higher.",
+  "exampleRu": "Фактическая стоимость была гораздо выше.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "army",
+  "translation": "армия",
+  "example": "His brother joined the army.",
+  "exampleRu": "Его брат пошёл в армию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "blood",
+  "translation": "кровь",
+  "example": "The nurse took a blood sample.",
+  "exampleRu": "Медсестра взяла анализ крови.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "block",
+  "translation": "квартал; блокировать",
+  "example": "The bank is two blocks away.",
+  "exampleRu": "Банк в двух кварталах отсюда.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "comfort",
+  "translation": "комфорт; утешать",
+  "example": "She tried to comfort the child.",
+  "exampleRu": "Она пыталась утешить ребёнка.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "command",
+  "translation": "команда; приказывать",
+  "example": "The dog obeys every command.",
+  "exampleRu": "Собака выполняет каждую команду.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "comment",
+  "translation": "комментарий; комментировать",
+  "example": "He left a comment under the video.",
+  "exampleRu": "Он оставил комментарий под видео.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "company",
+  "translation": "компания",
+  "example": "She works for a large company.",
+  "exampleRu": "Она работает в крупной компании.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "completely",
+  "translation": "полностью",
+  "example": "I completely forgot about it.",
+  "exampleRu": "Я совершенно забыл об этом.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "conference",
+  "translation": "конференция",
+  "example": "The conference starts on Monday.",
+  "exampleRu": "Конференция начинается в понедельник.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "confused",
+  "translation": "растерянный, сбитый с толку",
+  "example": "I was confused by the instructions.",
+  "exampleRu": "Инструкции сбили меня с толку.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "constantly",
+  "translation": "постоянно",
+  "example": "My phone rings constantly.",
+  "exampleRu": "Мой телефон постоянно звонит.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "content",
+  "translation": "содержание, контент",
+  "example": "The content of the course is useful.",
+  "exampleRu": "Содержание курса полезное.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "continuous",
+  "translation": "непрерывный",
+  "example": "We heard a continuous noise all night.",
+  "exampleRu": "Всю ночь мы слышали непрерывный шум.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "correctly",
+  "translation": "правильно",
+  "example": "Did I pronounce your name correctly?",
+  "exampleRu": "Я правильно произнёс ваше имя?",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "course",
+  "translation": "курс",
+  "example": "I am taking an English course.",
+  "exampleRu": "Я прохожу курс английского.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "criminal",
+  "translation": "преступник; преступный",
+  "example": "The police caught the criminal.",
+  "exampleRu": "Полиция поймала преступника.",
+  "pos": "сущ./прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "deeply",
+  "translation": "глубоко",
+  "example": "We are deeply grateful for your help.",
+  "exampleRu": "Мы глубоко благодарны за вашу помощь.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "definition",
+  "translation": "определение",
+  "example": "Look up the definition of this word.",
+  "exampleRu": "Посмотри определение этого слова.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "depressed",
+  "translation": "подавленный",
+  "example": "He felt depressed after losing his job.",
+  "exampleRu": "Он был подавлен после потери работы.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "designer",
+  "translation": "дизайнер",
+  "example": "The designer showed us her sketches.",
+  "exampleRu": "Дизайнер показала нам свои эскизы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "dialogue",
+  "translation": "диалог",
+  "example": "Read the dialogue with a partner.",
+  "exampleRu": "Прочитайте диалог с партнёром.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "difficulty",
+  "translation": "трудность",
+  "example": "She has difficulty remembering names.",
+  "exampleRu": "Ей трудно запоминать имена.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "direct",
+  "translation": "прямой; направлять",
+  "example": "Is there a direct flight to Rome?",
+  "exampleRu": "Есть прямой рейс в Рим?",
+  "pos": "прил./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "directly",
+  "translation": "напрямую",
+  "example": "You can contact the manager directly.",
+  "exampleRu": "Вы можете связаться с менеджером напрямую.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "double",
+  "translation": "двойной; удваивать",
+  "example": "I would like a double room.",
+  "exampleRu": "Мне нужен двухместный номер.",
+  "pos": "прил./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "drawing",
+  "translation": "рисунок",
+  "example": "The children made a drawing of their house.",
+  "exampleRu": "Дети нарисовали свой дом.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "emotional",
+  "translation": "эмоциональный",
+  "example": "It was an emotional moment for us.",
+  "exampleRu": "Для нас это был волнующий момент.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "engaged",
+  "translation": "помолвленный; занятый",
+  "example": "They got engaged last summer.",
+  "exampleRu": "Они обручились прошлым летом.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "episode",
+  "translation": "эпизод, серия",
+  "example": "I watched the last episode yesterday.",
+  "exampleRu": "Вчера я посмотрел последнюю серию.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "equal",
+  "translation": "равный; равняться",
+  "example": "All people have equal rights.",
+  "exampleRu": "Все люди имеют равные права.",
+  "pos": "прил./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "equally",
+  "translation": "одинаково, поровну",
+  "example": "Share the money equally.",
+  "exampleRu": "Разделите деньги поровну.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "error",
+  "translation": "ошибка",
+  "example": "The report contains several errors.",
+  "exampleRu": "В отчёте есть несколько ошибок.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A1",
+  "word": "example",
+  "translation": "пример",
+  "example": "Can you give me an example?",
+  "exampleRu": "Можете привести пример?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "except",
+  "translation": "кроме",
+  "example": "The shop is open every day except Sunday.",
+  "exampleRu": "Магазин открыт каждый день, кроме воскресенья.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "exception",
+  "translation": "исключение",
+  "example": "We can make an exception for you.",
+  "exampleRu": "Мы можем сделать для вас исключение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "expression",
+  "translation": "выражение",
+  "example": "This is a common English expression.",
+  "exampleRu": "Это распространённое английское выражение.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "extra",
+  "translation": "дополнительный",
+  "example": "Do you need an extra pillow?",
+  "exampleRu": "Вам нужна дополнительная подушка?",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "extremely",
+  "translation": "крайне",
+  "example": "The test was extremely difficult.",
+  "exampleRu": "Тест был крайне сложным.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "fantastic",
+  "translation": "фантастический, замечательный",
+  "example": "We had a fantastic holiday.",
+  "exampleRu": "Мы замечательно провели отпуск.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "fashion",
+  "translation": "мода",
+  "example": "She is interested in fashion.",
+  "exampleRu": "Она интересуется модой.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "female",
+  "translation": "женский; самка",
+  "example": "The team has a female captain.",
+  "exampleRu": "Капитан команды — женщина.",
+  "pos": "прил./сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "feeling",
+  "translation": "чувство",
+  "example": "I have a strange feeling about this.",
+  "exampleRu": "У меня странное предчувствие на этот счёт.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "fortune",
+  "translation": "состояние; удача",
+  "example": "He made a fortune in business.",
+  "exampleRu": "Он нажил состояние в бизнесе.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "guarantee",
+  "translation": "гарантия; гарантировать",
+  "example": "The watch has a two-year guarantee.",
+  "exampleRu": "На часы есть гарантия два года.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "hearing",
+  "translation": "слух; слушание",
+  "example": "The loud noise damaged his hearing.",
+  "exampleRu": "Громкий шум повредил ему слух.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "honest",
+  "translation": "честный",
+  "example": "Be honest with me.",
+  "exampleRu": "Будь со мной честен.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "hopefully",
+  "translation": "надеюсь",
+  "example": "Hopefully, the weather will be fine.",
+  "exampleRu": "Надеюсь, погода будет хорошей.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "horrible",
+  "translation": "ужасный",
+  "example": "The food tasted horrible.",
+  "exampleRu": "Еда была ужасной на вкус.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "huge",
+  "translation": "огромный",
+  "example": "They live in a huge house.",
+  "exampleRu": "Они живут в огромном доме.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "human",
+  "translation": "человек; человеческий",
+  "example": "The human brain is very complex.",
+  "exampleRu": "Человеческий мозг очень сложен.",
+  "pos": "сущ./прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "illegal",
+  "translation": "незаконный",
+  "example": "It is illegal to park here.",
+  "exampleRu": "Здесь парковаться запрещено законом.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "immediate",
+  "translation": "немедленный",
+  "example": "We need an immediate answer.",
+  "exampleRu": "Нам нужен немедленный ответ.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "importance",
+  "translation": "важность",
+  "example": "He explained the importance of sleep.",
+  "exampleRu": "Он объяснил важность сна.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "impossible",
+  "translation": "невозможный",
+  "example": "It is impossible to sleep here.",
+  "exampleRu": "Здесь невозможно спать.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "impression",
+  "translation": "впечатление",
+  "example": "She made a good impression on us.",
+  "exampleRu": "Она произвела на нас хорошее впечатление.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "including",
+  "translation": "включая",
+  "example": "Six people, including me, came.",
+  "exampleRu": "Пришли шесть человек, включая меня.",
+  "pos": "предл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "income",
+  "translation": "доход",
+  "example": "Their income has increased this year.",
+  "exampleRu": "Их доход в этом году вырос.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "introduction",
+  "translation": "введение; знакомство",
+  "example": "The introduction explains the main idea.",
+  "exampleRu": "Во введении объясняется основная мысль.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "journalist",
+  "translation": "журналист",
+  "example": "A journalist asked him a question.",
+  "exampleRu": "Журналист задал ему вопрос.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "judge",
+  "translation": "судья; судить",
+  "example": "Do not judge people by their clothes.",
+  "exampleRu": "Не суди людей по одежде.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "length",
+  "translation": "длина",
+  "example": "Measure the length of the table.",
+  "exampleRu": "Измерь длину стола.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "level",
+  "translation": "уровень",
+  "example": "What is your level of English?",
+  "exampleRu": "Какой у вас уровень английского?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "limited",
+  "translation": "ограниченный",
+  "example": "We have a limited amount of time.",
+  "exampleRu": "У нас ограниченное количество времени.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "location",
+  "translation": "местоположение",
+  "example": "The hotel is in a great location.",
+  "exampleRu": "Отель расположен в отличном месте.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "management",
+  "translation": "управление; руководство",
+  "example": "Good time management helps a lot.",
+  "exampleRu": "Хорошее управление временем очень помогает.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "narrow",
+  "translation": "узкий",
+  "example": "The street is very narrow.",
+  "exampleRu": "Улица очень узкая.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "national",
+  "translation": "национальный",
+  "example": "Today is a national holiday.",
+  "exampleRu": "Сегодня государственный праздник.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "nature",
+  "translation": "природа",
+  "example": "I love spending time in nature.",
+  "exampleRu": "Я люблю проводить время на природе.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "obey",
+  "translation": "подчиняться, соблюдать",
+  "example": "Drivers must obey the rules.",
+  "exampleRu": "Водители обязаны соблюдать правила.",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "organize",
+  "translation": "организовывать",
+  "example": "Who will organize the party?",
+  "exampleRu": "Кто организует вечеринку?",
+  "pos": "гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "organization",
+  "translation": "организация",
+  "example": "She works for an international organization.",
+  "exampleRu": "Она работает в международной организации.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "passion",
+  "translation": "страсть, увлечение",
+  "example": "Music is his passion.",
+  "exampleRu": "Музыка — его страсть.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "patience",
+  "translation": "терпение",
+  "example": "Teaching requires patience.",
+  "exampleRu": "Преподавание требует терпения.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "perfect",
+  "translation": "идеальный",
+  "example": "The weather is perfect for a walk.",
+  "exampleRu": "Погода идеальна для прогулки.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "phase",
+  "translation": "этап, фаза",
+  "example": "The project is in its final phase.",
+  "exampleRu": "Проект на завершающем этапе.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "politician",
+  "translation": "политик",
+  "example": "The politician gave a short speech.",
+  "exampleRu": "Политик произнёс короткую речь.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "prepared",
+  "translation": "готовый, подготовленный",
+  "example": "I was not prepared for the question.",
+  "exampleRu": "Я не был готов к этому вопросу.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "president",
+  "translation": "президент",
+  "example": "The president will visit the city.",
+  "exampleRu": "Президент посетит город.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "product",
+  "translation": "продукт, изделие",
+  "example": "The company sells a new product.",
+  "exampleRu": "Компания продаёт новый продукт.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "profession",
+  "translation": "профессия",
+  "example": "Nursing is a respected profession.",
+  "exampleRu": "Медсестра — уважаемая профессия.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "project",
+  "translation": "проект",
+  "example": "Our project is almost finished.",
+  "exampleRu": "Наш проект почти готов.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A2",
+  "word": "public",
+  "translation": "общественный; публика",
+  "example": "We went to the public library.",
+  "exampleRu": "Мы пошли в публичную библиотеку.",
+  "pos": "прил./сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "rare",
+  "translation": "редкий",
+  "example": "This is a rare bird.",
+  "exampleRu": "Это редкая птица.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "reality",
+  "translation": "реальность",
+  "example": "Her dream became a reality.",
+  "exampleRu": "Её мечта стала реальностью.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "record",
+  "translation": "запись; рекорд; записывать",
+  "example": "He broke the world record.",
+  "exampleRu": "Он побил мировой рекорд.",
+  "pos": "сущ./гл.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "religion",
+  "translation": "религия",
+  "example": "The book compares different religions.",
+  "exampleRu": "В книге сравниваются разные религии.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "response",
+  "translation": "ответ, реакция",
+  "example": "We received a quick response.",
+  "exampleRu": "Мы получили быстрый ответ.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "series",
+  "translation": "серия; сериал",
+  "example": "It is my favourite TV series.",
+  "exampleRu": "Это мой любимый сериал.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "simply",
+  "translation": "просто",
+  "example": "Simply press the green button.",
+  "exampleRu": "Просто нажмите зелёную кнопку.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "slightly",
+  "translation": "слегка",
+  "example": "Prices are slightly higher today.",
+  "exampleRu": "Сегодня цены немного выше.",
+  "pos": "нареч.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "speaker",
+  "translation": "оратор; динамик",
+  "example": "The speaker answered our questions.",
+  "exampleRu": "Докладчик ответил на наши вопросы.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "A1",
+  "word": "special",
+  "translation": "особенный",
+  "example": "Today is a special day.",
+  "exampleRu": "Сегодня особенный день.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "system",
+  "translation": "система",
+  "example": "The school has a new grading system.",
+  "exampleRu": "В школе новая система оценок.",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "total",
+  "translation": "общий; итог",
+  "example": "The total cost is fifty dollars.",
+  "exampleRu": "Общая стоимость — пятьдесят долларов.",
+  "pos": "прил./сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "unfair",
+  "translation": "несправедливый",
+  "example": "The decision seems unfair.",
+  "exampleRu": "Решение кажется несправедливым.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B1",
+  "word": "universe",
+  "translation": "вселенная",
+  "example": "How old is the universe?",
+  "exampleRu": "Сколько лет вселенной?",
+  "pos": "сущ.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "unknown",
+  "translation": "неизвестный",
+  "example": "The cause of the fire is unknown.",
+  "exampleRu": "Причина пожара неизвестна.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "upper",
+  "translation": "верхний",
+  "example": "Our office is on the upper floor.",
+  "exampleRu": "Наш офис на верхнем этаже.",
+  "pos": "прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ },
+ {
+  "level": "B2",
+  "word": "worldwide",
+  "translation": "по всему миру",
+  "example": "The film was popular worldwide.",
+  "exampleRu": "Фильм был популярен во всём мире.",
+  "pos": "нареч./прил.",
+  "source": "WordUp editorial — Batch36 user list"
+ }
+]

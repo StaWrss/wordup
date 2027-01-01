@@ -1,0 +1,146 @@
+[
+  {
+    "level": "A1",
+    "word": "ticket office",
+    "translation": "касса",
+    "example": "We bought our tickets at the ticket office.",
+    "exampleRu": "Мы купили билеты в кассе.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "B1",
+    "word": "cope with",
+    "translation": "справляться с",
+    "example": "She has learned to cope with stress.",
+    "exampleRu": "Она научилась справляться со стрессом.",
+    "pos": "фраз. гл.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "B2",
+    "word": "turnover",
+    "translation": "оборот; текучесть кадров",
+    "example": "Staff turnover has fallen since the new policy was introduced.",
+    "exampleRu": "Текучесть кадров снизилась после введения новой политики.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C2",
+    "word": "incontrovertible",
+    "translation": "неопровержимый",
+    "example": "There is incontrovertible evidence that the figures were altered.",
+    "exampleRu": "Есть неопровержимые доказательства того, что цифры были изменены.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C2",
+    "word": "untenable",
+    "translation": "несостоятельный; незащитимый",
+    "example": "The data made the original explanation untenable.",
+    "exampleRu": "Данные сделали первоначальное объяснение несостоятельным.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "B2",
+    "word": "mandatory",
+    "translation": "обязательный",
+    "example": "Attendance is mandatory for all first-year students.",
+    "exampleRu": "Посещение обязательно для всех студентов первого курса.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "contention",
+    "translation": "утверждение; предмет спора",
+    "example": "The central point of contention is how the funds should be distributed.",
+    "exampleRu": "Главный предмет спора — то, как следует распределить средства.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "disenfranchise",
+    "translation": "лишать избирательных или гражданских прав",
+    "example": "The proposed rule could disenfranchise thousands of voters.",
+    "exampleRu": "Предлагаемое правило может лишить избирательных прав тысячи людей.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "contentiousness",
+    "translation": "спорный характер",
+    "example": "The contentiousness of the proposal became clear during the debate.",
+    "exampleRu": "Спорный характер предложения стал очевиден во время дебатов.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "conflate",
+    "translation": "смешивать; ошибочно отождествлять",
+    "example": "We should not conflate correlation with causation.",
+    "exampleRu": "Не следует смешивать корреляцию с причинно-следственной связью.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "proponent",
+    "translation": "сторонник; приверженец",
+    "example": "She is a strong proponent of public education.",
+    "exampleRu": "Она является активной сторонницей государственного образования.",
+    "pos": "сущ.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "conducive to",
+    "translation": "способствующий; благоприятный для",
+    "example": "A quiet environment is conducive to concentration.",
+    "exampleRu": "Тихая обстановка способствует концентрации.",
+    "pos": "прил. выраж.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C1",
+    "word": "insofar as",
+    "translation": "постольку, поскольку",
+    "example": "The proposal is useful insofar as it addresses the main problem.",
+    "exampleRu": "Предложение полезно постольку, поскольку оно решает главную проблему.",
+    "pos": "союз.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C2",
+    "word": "invidious",
+    "translation": "несправедливый; вызывающий обиду",
+    "example": "The comparison creates an invidious distinction between the groups.",
+    "exampleRu": "Это сравнение создаёт несправедливое различие между группами.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C2",
+    "word": "antedate",
+    "translation": "предшествовать по времени; датировать задним числом",
+    "example": "The tradition may antedate the establishment of the institution.",
+    "exampleRu": "Эта традиция, возможно, возникла раньше основания учреждения.",
+    "pos": "гл.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  },
+  {
+    "level": "C2",
+    "word": "quotidian",
+    "translation": "повседневный; обыденный",
+    "example": "The novel finds meaning in the quotidian routines of family life.",
+    "exampleRu": "Роман находит смысл в повседневных семейных заботах.",
+    "pos": "прил.",
+    "source": "WordUp editorial — Batch35 thematic expansion"
+  }
+]

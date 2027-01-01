@@ -30,7 +30,7 @@ class Batch2631RegressionTests(unittest.TestCase):
         self.assertRegex(HTML, r"#flash \.word,[\s\S]*?overflow-wrap\s*:\s*anywhere")
 
     def test_service_worker_cache_was_bumped(self):
-        self.assertIn("wordup-pwa-batch26-31-", SW)
+        self.assertRegex(SW, r"wordup-pwa-batch45-20270101")
 
     def test_dictionary_csv_export_control_is_removed(self):
         self.assertNotIn('id="exportDictionary"', HTML)
