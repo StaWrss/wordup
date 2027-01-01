@@ -1,15 +1,25 @@
-# WordUp v65 — Stage 2: SRS
+# Batch26.28+ changes
 
-## Изменения Stage 2
-- Исправлен рост интервала при оценке «С трудом»: повторные успешные ответы постепенно увеличивают срок примерно на 20%.
-- Уточнены и ограничены значения интервалов, повторений, коэффициента сложности и серии ошибок.
-- Добавлено различие между узнаванием (выбор ответа) и воспроизведением (самостоятельный ввод/сбор предложения) в тестах.
-- Правильный досрочный ответ не сдвигает уже установленную дату повторения; ошибка возвращает слово в короткий цикл.
-- Очередь повторений дедуплицируется по headword и сортируется по ближайшему сроку.
-- Добавлены тесты, извлекающие реальные функции SRS и очереди непосредственно из `index.html`.
-- Service Worker использует отдельный кэш `wordup-pwa-v65-stage2`.
+- Audited Batch26.27 archive and recorded baseline counts.
+- Added staged CSV/TSV/JSON dictionary importer with normalization, duplicate checks, POS mapping, CEFR validation, source provenance, quality flags and reporting.
+- Added unit tests and external-source/license register.
+- No UI, card flow, spaced repetition, storage keys, backup format or existing vocabulary records were changed.
+- No new cards were activated because licensed source dumps could not be retrieved in the execution environment.
 
-## Сохранено
-- Дизайн, режимы обучения, словарь из 2 230 слов и структура резервных копий.
-- Ключи localStorage и структура объектов расписания; импорт старых данных не требует миграции.
-- Все изменения Stage 1.
+## Batch26.29 — importer quality gate hardening
+- Unknown POS labels are now explicitly flagged and cannot pass the required-field gate.
+- Added a whitelist of all POS labels observed in the existing 3,320-card application dictionary.
+- Added a safety hold for same-headword/different-POS candidates because current learning progress is keyed by headword and can collide across senses/parts of speech.
+- Expanded importer unit coverage from 4 to 10 tests.
+- No active dictionary cards or app runtime files were changed.
+
+# Batch26.30 — Dictionary & Progress Upgrade
+
+- Added CEFR level filtering in the dictionary.
+- Added a review-needed filter and dictionary sorting by alphabet, CEFR level, and difficulty.
+- Added CSV export for the currently filtered dictionary results.
+- Added a seven-day activity view to the progress dashboard.
+- Improved narrow-screen layout for dictionary controls.
+- Bumped the service-worker cache name to force clients to load the updated interface.
+- Preserved the active vocabulary, local progress schema, backup format, importer, and spaced-repetition logic.
+- Verification: importer tests 10/10 passed; all four inline JavaScript blocks pass `node --check`.

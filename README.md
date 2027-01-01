@@ -1,24 +1,22 @@
-# WordUp v65 — Stage 2
+# WordUp dictionary import pipeline
 
-## Что включено
+Python 3.9+; standard library only. The tool accepts CSV, TSV and JSON. It never writes into `index.html` or `dictionary-extra.js` directly and does not change application storage or learning logic.
 
-Stage 1: надёжность локального хранения, восстановление, проверка и безопасный импорт/экспорт.
+## Run
 
-Stage 2: аудит и корректировка интервального повторения (SRS).
+```bash
+python tools/import_dictionary.py incoming.csv --existing dictionary-extra.js --out build/import-001
+python tools/import_dictionary.py incoming.tsv --existing dictionary-extra.js --out build/import-001 --promote
+```
 
-- Три оценки карточки: «Не вспомнил», «С трудом», «Легко» — с разными начальными интервалами.
-- Повторные успешные ответы «С трудом» постепенно увеличивают интервал, а не оставляют слово на одном сроке.
-- Коэффициент сложности и число ошибок хранятся отдельно для каждого слова.
-- Серии ошибок сохраняют короткие интервалы; коэффициент сложности ограничен безопасным диапазоном.
-- Досрочный успешный ответ не переносит дату следующего повторения.
-- В тестах выбор из вариантов учитывается как узнавание, а самостоятельный ввод/сбор предложения — как воспроизведение. Воспроизведение увеличивает интервал сильнее.
-- Ошибка в тесте возвращает слово на повтор через 20 минут.
-- Очередь повторений сортируется по сроку и удаляет дубликаты по слову.
+Without `--promote`, all outputs are staging files only. `candidates.json` records every input row, score, status and QA flags. `eligible.json` contains records passing deterministic field checks. `report.json` and `report.txt` summarize the batch. With `--promote`, `dictionary-extra-import.js` is emitted in the current app's established sidecar format; it contains only eligible rows. Review that file and merge it into the sidecar only after QA.
 
-## Совместимость
+## Accepted column aliases
 
-Существующие ключи `wordup_*`, двухслотовые снимки и структура расписания сохранены. Новые значения `lastRating` записываются в уже существующее поле расписания; миграция данных не требуется. Сохранения v63/v64/v65 Stage 1 остаются читаемыми. Словарь и формат резервной копии не менялись.
+`word/headword/lemma`, `translation/russian/ru`, `pos/part_of_speech`, `level/cefr`, `definition/gloss`, `example/example_en`, `example_ru/exampleRu`, `source/provenance`, `frequency/freq/zipf`.
 
-## Проверки
+CEFR values must be one of A1, A2, B1, B2, C1, C2. Unknown values stay null and cannot be promoted. POS aliases map common English labels to the application's Russian POS labels. Existing cards are checked by normalized `word + pos`; homographs with different POS are allowed. A repeated translation is not treated as a duplicate because polysemy and translation ambiguity need sense-level review.
 
-Запуск тестов: `node --test tests/*.test.cjs`.
+## Quality gate
+
+A card can become eligible only if it has a valid English headword, Cyrillic translation, POS, known CEFR, source, usable English example and Russian example translation, and reaches the configured score (default 90). A definition and frequency improve the score. This is a conservative structural gate, not a semantic translation verifier: example naturalness, definition accuracy and CEFR validity still need independent source corroboration or editorial review. The importer deliberately does not invent definitions, examples, translations, frequencies or CEFR levels.

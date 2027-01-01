@@ -1,20 +1,7 @@
-WordUp 2.0 — предварительная публикационная сборка v67
+WordUp Batch26.28+ working package
 
-В архиве находятся файлы приложения. Для GitHub Pages распакуйте архив и загрузите СОДЕРЖИМОЕ папки в корень репозитория, чтобы index.html находился в корне. Не загружайте ZIP как единственный файл сайта.
+This package preserves the Batch26.27 application UI and learning/storage behavior. It adds a source register, audit report, and a standalone staged dictionary importer under tools/.
 
-Что изменено:
-- Новый единый визуальный стиль: светлая палитра, мягкие поверхности, крупные скругления.
-- Добавлена тёмная тема и режим «как на устройстве». Кнопка темы находится в верхней панели; повторные нажатия переключают системную, светлую и тёмную темы.
-- Обновлены главная область, карточки, кнопки, поля, вкладки и нижняя навигация.
-- Добавлена кнопка быстрого доступа к существующим настройкам.
-- Обновлён Service Worker cache name, чтобы браузер получил новую версию интерфейса.
+No new vocabulary cards were activated in this batch: external source archives could not be retrieved by the processing environment, and no unverified data was fabricated. See docs/AUDIT_REPORT.md for exact counts and test results.
 
-Сохранены существующие словарь, алгоритмы обучения и повторения, логика тестов, localStorage и форматы резервных копий. Новая тема хранится отдельно в ключе wordup_theme_v2.
-
-Проверки:
-- ZIP прошёл проверку целостности.
-- Встроенные JavaScript-блоки и sw.js прошли проверку синтаксиса Node.js.
-- CSS прошёл проверку парсера; manifest.webmanifest — проверку JSON.
-- Полноценный браузерный тест не завершён: локальный Chromium заблокировал открытие страницы средой выполнения.
-
-Это предварительная сборка WordUp 2.0 на базе доступной публикационной версии Batch26.8 с UI-исправлениями. Она не включает интеграцию всех отдельных исследовательских работ Batch26.9–26.11. Публичный сайт не изменён.
+To publish, upload the contents of this folder to the existing static hosting root. Do not upload the tools/ and docs/ directories unless you want them publicly hosted; they are development materials. Keep index.html, dictionary-extra.js, sw.js, manifest and icons together.
