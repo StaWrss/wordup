@@ -205,6 +205,68 @@ body{overflow-x:clip}
 .weekday{min-width:0;text-align:center;padding:8px 3px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}
 .weekday strong{display:block;font-size:15px;margin-top:5px}.weekday span{font-size:10px;color:var(--muted)}
 .weekbar{height:5px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:7px}.weekbar i{display:block;height:100%;background:var(--accent);border-radius:8px}
+
+
+/* Batch26.31: stable card controls across desktop and mobile.
+   The former mobile flex override conflicted with the generic .actions grid
+   and 100%-width button rule. Keep the two rating actions in an explicit
+   equal-column grid at every viewport width. */
+#cardRatings.actions{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:10px;
+  width:100%;
+  min-width:0;
+}
+#cardRatings .btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-width:0;
+  min-height:50px;
+  padding:11px 12px;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  line-height:1.25;
+  flex:none;
+}
+#flash{
+  width:100%;
+  min-width:0;
+  min-height:clamp(220px,32vh,320px);
+  height:auto;
+  overflow-wrap:anywhere;
+}
+#flash .word,
+#flash .translation,
+#flash .example,
+#flash #cardUsage{
+  max-width:100%;
+  min-width:0;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+#cardTools.actions{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 52px;
+  align-items:stretch;
+}
+#cardTools .btn{min-width:0;white-space:normal}
+#recallEntry.actions{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:stretch;
+}
+#recallEntry #recallInput{width:100%;min-width:0}
+@media(max-width:380px){
+  #cardRatings.actions{gap:7px}
+  #cardRatings .btn{min-height:48px;padding:10px 6px;font-size:13px}
+  #cardTools.actions{grid-template-columns:minmax(0,1fr) 48px}
+  #recallEntry.actions{grid-template-columns:minmax(0,1fr)}
+}
+
 </style></head>
 <body>
 <div id="onboarding" class="onboarding" hidden role="dialog" aria-modal="true" aria-labelledby="onboardingTitle">
