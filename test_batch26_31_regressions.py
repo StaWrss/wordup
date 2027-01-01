@@ -32,6 +32,42 @@ class Batch2631RegressionTests(unittest.TestCase):
     def test_service_worker_cache_was_bumped(self):
         self.assertIn("wordup-pwa-batch26-31-", SW)
 
+    def test_dictionary_csv_export_control_is_removed(self):
+        self.assertNotIn('id="exportDictionary"', HTML)
+        self.assertNotIn('addEventListener("click",exportDictionaryCSV)', HTML)
+
+    def test_active_recall_never_shows_know_rating(self):
+        reveal = HTML[HTML.index("function reveal()"):HTML.index("function submitRecall()")]
+        self.assertIn('if(activeRecall){recallSubmitted=true;', reveal)
+        self.assertIn('$("know").hidden=true', reveal)
+        self.assertIn('$("again").hidden=false', reveal)
+        self.assertIn('$("recallEntry").hidden=false', reveal)
+
+    def test_inactive_recall_keeps_two_rating_buttons(self):
+        render = HTML[HTML.index("function renderCard()"):HTML.index("function reveal()")]
+        self.assertIn('$("know").hidden=activeRecall', render)
+        self.assertIn('$("again").hidden=false', render)
+        self.assertIn('$("cardRatings").classList.toggle("recall-mode",activeRecall)', render)
+
+    def test_active_recall_has_input_without_extra_check_button(self):
+        self.assertIn('id="recallInput"', HTML)
+        self.assertNotIn('id="recallCheck"', HTML)
+        self.assertIn('function submitRecall()', HTML)
+        self.assertIn('e.key==="Enter"', HTML)
+        self.assertIn('$ ("flash").onclick=reveal'.replace('$ (', '$('), HTML)
+
+    def test_there_is_one_toggle_with_two_distinct_states(self):
+        self.assertEqual(HTML.count('id="activeRecallToggle"'), 1)
+        self.assertIn('activeRecall=!activeRecall', HTML)
+        self.assertIn('$ ("know").hidden=activeRecall'.replace('$ (', '$('), HTML)
+        self.assertIn('$ ("again").hidden=false'.replace('$ (', '$('), HTML)
+        self.assertIn('$ ("recallEntry").hidden=!activeRecall'.replace('$ (', '$('), HTML)
+
+
+    def test_empty_undo_row_does_not_reserve_layout_space(self):
+        self.assertIn('id="undoRow" hidden', HTML)
+        self.assertRegex(HTML, r"#undoRow\[hidden\][^}]*display\s*:\s*none\s*!important")
+
     def test_active_dictionary_has_required_fields_and_no_exact_duplicates(self):
         core_start = HTML.index("const CORE_WORDS = [") + len("const CORE_WORDS = ")
         core, _ = json.JSONDecoder().raw_decode(HTML[core_start:])

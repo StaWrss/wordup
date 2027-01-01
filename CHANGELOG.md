@@ -34,3 +34,34 @@
 - Verification: 15/15 Python tests passed; all 3 inline JavaScript blocks and Service Worker passed `node --check`; active dictionary contains 3,320 structurally complete cards and no exact normalized `word + pos` duplicates.
 - No new vocabulary cards were added; no verified licensed bilingual source was available in the archive.
 - iPhone/Safari visual QA and browser backup round-trip remain untested.
+
+
+## Batch26.31.1 — UI correction from iPhone screenshots
+- Removed the Dictionary CSV export button.
+- Removed the card audio control and the optional typed-recall row from the learning-card screen.
+- Fixed the empty undo-action row that reserved visible layout space while its button was hidden.
+- Simplified inactive Active Recall mode to the two rating actions: Don't know / Know.
+- Simplified active Active Recall mode to Show translation / Don't know; after revealing, Show translation becomes Know.
+- Kept the Active Recall mode switch compact and retained progress undo and backup/export features.
+- Added three regression tests; full suite now passes 18/18.
+
+
+## Batch26.31.2 — Active Recall answer input
+- Replaced the Active Recall "Показать перевод" action with a translation input and "Проверить" button.
+- Kept the "Не знаю" action available before reveal.
+- Checking a non-empty answer reveals the translation and then offers the normal "Не знаю" / "Знаю" rating.
+- Tapping the card itself reveals the translation at any time.
+- Enter key submits the input; blank answers are not submitted.
+
+
+## Batch26.31.3 — distinct Active Recall modes
+- Active Recall OFF displays only "Знаю" and "Не знаю".
+- Active Recall ON displays the translation input, "Проверить", and "Не знаю"; "Знаю" stays hidden, including after tapping the card to reveal the answer.
+- Added regression tests for strict separation of the two modes.
+
+
+## Batch26.31.4 — one Active Recall toggle
+- Kept exactly one original Active Recall toggle with ON/OFF states.
+- OFF shows only "Знаю" and "Не знаю".
+- ON shows the translation input and "Не знаю"; removed the extra "Проверить" button. Enter submits, and tapping the card reveals the translation.
+- Bumped Service Worker cache key for reliable update delivery to iPhone/PWA clients.
